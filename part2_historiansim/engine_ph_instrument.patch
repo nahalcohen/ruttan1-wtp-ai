@@ -1,0 +1,19 @@
+diff --git a/src/historiansim/measurement/instrument.py b/src/historiansim/measurement/instrument.py
+index 6cc622c..00ecc01 100644
+--- a/src/historiansim/measurement/instrument.py
++++ b/src/historiansim/measurement/instrument.py
+@@ -105,6 +105,14 @@ INSTRUMENT_CLASSES: dict[str, InstrumentClass] = {
+         lsb=1 / 4096, drift_per_day=0.00003, spike_per_day=0.04,
+         freeze_per_month=0.3, deadband=0.004,
+     ),
++    "ph": InstrumentClass(
++        # In-line pH electrode: continuous, a glass-membrane response of a few
++        # tens of seconds, and the slow reference drift that makes pH probes
++        # the most-calibrated instrument on a neutralisation plant.
++        name="ph", tau_s=20.0, noise_sigma=0.0018, noise_tau_s=120.0,
++        lsb=1 / 4096, drift_per_day=0.0002, spike_per_day=0.03,
++        freeze_per_month=0.4, deadband=0.002,
++    ),
+     "analyzer": InstrumentClass(
+         name="analyzer", tau_s=90.0, noise_sigma=0.005, noise_tau_s=600.0,
+         lsb=1 / 512, drift_per_day=0.0004, sample_s=300.0, spike_per_day=0.02,
