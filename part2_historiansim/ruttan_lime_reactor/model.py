@@ -259,6 +259,8 @@ class RuttanLimeReactor(UnitModel):
             "JT-A1": p["P_ag"] * (0.35 + 0.65 * (1.0 - max(p["ag_loss"], 0.0))),
             "FT-STP": qstp * 3600.0,
             "TI-901": d["T_amb"],
+            "CALC-DOSE": qs * slurry_density(w_out) * w_out * CAO_PER_CAOH2 / max(qf, 1e-9),
+            "CALC-PUMPEFF": 100.0 * qs / max(p["D_pc"] * max(u["SC-S1"], 0.0), 1e-9 / 3600),
         }
 
     # -- equilibrium ------------------------------------------------------
