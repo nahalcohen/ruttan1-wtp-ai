@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ruttan Reactor 1 replay</title>
+<meta name="claude:search" content="A control-room style replay of 90 days of simulated historian data from a lime neutralisation reactor treating acid mine drainage. Play, pause and scrub through time while a process mimic shows live tag values and trend charts scroll. Jump to each fault episode and optionally reveal its root cause. Resembles a DCS operator screen or historian trend viewer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#d9dbdd,#1b1e22);--panel:light-dark(#e8e9eb,#24282d);--ink:light-dark(#16191d,#e6e8ea);--sub:light-dark(#4f5660,#9aa2ab);
+--line:light-dark(#6b727b,#7d858f);--water:light-dark(#3f6f9e,#6f9fd0);--lime:light-dark(#8a6d1f,#c7a24a);--box:light-dark(#ffffff,#121417);
+--alarm:#f2c200;--alarmink:#1a1600;--trip:#d22c1f;--fault:light-dark(#c9473b,#e0675b);--benign:light-dark(#3d78b5,#6fa3da);--sp:light-dark(#1f9b55,#4fc883)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+header{padding:14px max(2vw,16px) 8px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:end}
+h1{font-size:clamp(24px,3.2vw,36px);line-height:1.05;margin:0;font-weight:700}
+.sub{color:var(--sub);font-size:14px;margin:4px 0 0}
+.clock{font:500 clamp(18px,2.2vw,26px) "IBM Plex Mono",ui-monospace,monospace;margin-left:auto;text-align:right}
+.clock small{display:block;font:13px "IBM Plex Sans",sans-serif;color:var(--sub)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 max(2vw,16px) 10px}
+button,select{font:600 15px "IBM Plex Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--benign);outline-offset:2px}
+#play{min-width:96px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+label.tg{display:flex;gap:8px;align-items:center;min-height:44px;padding:0 6px;font-size:14px;cursor:pointer}
+label.tg input{width:20px;height:20px}
+.tl{position:relative;margin:0 max(2vw,16px);height:46px}
+.tl .band{position:absolute;top:0;height:18px;border-radius:3px;cursor:pointer}
+.tl .band.f{background:var(--fault)}.tl .band.b{background:var(--benign)}
+.tl .base{position:absolute;top:0;left:0;height:18px;border:1px dashed var(--line);border-radius:3px}
+.tl input{position:absolute;left:0;right:0;top:20px;width:100%;margin:0;height:26px}
+.tl .lab{position:absolute;top:2px;font-size:11px;font-weight:700;color:#fff;pointer-events:none;white-space:nowrap;overflow:hidden}
+main{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;padding:6px max(2vw,16px) 18px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border-radius:8px;padding:10px}
+#mimic{width:100%;height:auto;display:block}
+#mimic .eq{fill:var(--box);stroke:var(--line);stroke-width:2}
+#mimic .liq{fill:var(--water);opacity:.25}
+#mimic .w{stroke:var(--water);stroke-width:4;fill:none}
+#mimic .l{stroke:var(--lime);stroke-width:4;fill:none}
+#mimic .t{fill:var(--ink);font:600 16px "IBM Plex Sans",sans-serif}
+#mimic .s{fill:var(--sub);font:14px "IBM Plex Sans",sans-serif}
+#mimic .vb{fill:var(--box);stroke:var(--line);stroke-width:1}
+#mimic .vb.a{fill:var(--alarm);stroke:var(--alarmink)}
+#mimic .vb.r{fill:var(--trip);stroke:var(--trip)}
+#mimic .v{fill:var(--ink);font:500 18px "IBM Plex Mono",ui-monospace,monospace}
+#mimic .vb.a+text{fill:var(--alarmink)}#mimic .vb.r+text{fill:#fff}
+#mimic .tag{fill:var(--sub);font:600 13px "IBM Plex Sans",sans-serif}
+.trends{display:grid;gap:8px}
+.tr h3{margin:0 0 2px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.tr h3 span{font-weight:400;font-size:13px;color:var(--sub);display:inline-flex;align-items:center;gap:4px}
+.tr h3 i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.tr canvas{width:100%;height:96px;display:block}
+#event{grid-column:1/-1}
+#event h2{margin:0 0 4px;font-size:18px}
+#event p{margin:0 0 6px;max-width:75ch}
+#event ul{margin:4px 0 0;padding-left:18px;columns:2 300px;font-size:14px}
+.state{display:inline-block;font-weight:700;font-size:13px;padding:2px 8px;border-radius:4px;margin-right:8px;vertical-align:2px}
+.state.n{background:var(--sp);color:#fff}.state.f{background:var(--fault);color:#fff}.state.b{background:var(--benign);color:#fff}
+.hidden{color:var(--sub);font-style:italic}
+#loading{padding:40px max(2vw,16px);font-size:17px}
+.note{color:var(--sub);font-size:13px;padding:0 max(2vw,16px) 16px;max-width:110ch}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Ruttan Reactor 1 replay</h1>
+    <p class="sub">Simulated historian, 90 days of the RX-1 lime neutralisation train, played back like a control-room screen</p>
+  </div>
+  <div class="clock" id="clock">--<small id="day">loading</small></div>
+</header>
+<div id="loading">Loading 90 days of historian data… <span id="prog">0 MB</span></div>
+<div id="app" hidden>
+  <div class="bar">
+    <button id="play" type="button">Pause</button>
+    <select id="speed" aria-label="Playback speed">
+      <option value="12">1 hour per second</option>
+      <option value="72" selected>6 hours per second</option>
+      <option value="288">1 day per second</option>
+      <option value="864">3 days per second</option>
+    </select>
+    <button id="prev" type="button">Previous event</button>
+    <button id="next" type="button">Next event</button>
+    <label class="tg"><input type="checkbox" id="reveal"> Show root causes</label>
+  </div>
+  <div class="tl" id="tl"><input type="range" id="scrub" min="0" max="1" step="1" value="0" aria-label="Time in record"></div>
+  <main>
+    <section class="card">
+      <svg id="mimic" viewBox="0 0 1000 560" role="img" aria-label="Process mimic of Reactor 1 with live tag values"></svg>
+    </section>
+    <section class="card trends" id="trends"></section>
+    <section class="card" id="event"></section>
+  </main>
+  <p class="note">Values are 5-minute averages of the simulated 60 s historian (HistorianSim plant ruttan_lime_reactor, seed 7). A value box turns yellow when it sits more than 4 standard deviations from its first-14-day baseline, and red when a controller is out of its normal mode. Red bands on the timeline are fault episodes; blue bands are deliberate operator moves.</p>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+let D,N,T,pos=0,playing=true,last=0,base={};
+const W=3*288; // trend window: 3 days of 5-min samples
+
+async function load(){
+  const r=await fetch('data.json');const rd=r.body.getReader();const parts=[];let got=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('prog').textContent=(got/1e6).toFixed(1)+' MB';}
+  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+// mimic layout: [tag, x, y, label, unit, decimals]
+const BW=104,BH=30;
+const BOX=[
+ ["TI-901",20,40,"Ambient","degC",1],
+ ["PIT-10",170,150,"PIT-10","bar",2],["AIT-10",285,150,"AIT-10","uS/cm",0],["TI-10",400,150,"TI-10","degC",1],["FIC-1.PV",515,150,"FIC-1","m3/h",0],
+ ["LIT-PIT",10,505,"LIT-PIT","m",2],["SI-15",122,505,"SI-15","%",1],["JI-15",234,505,"JI-15","kW",0],
+ ["AIC-12.PV",470,290,"AIC-12","pH",2],["AIT-13",470,345,"AIT-13","pH",2],["LIT-12",470,400,"LIT-12","m",3],["AIC-12.MODE",470,455,"AIC-12 mode","",0],
+ ["CALC-DOSE",600,510,"Lime dose","kg/m3",3],
+ ["PIT-11",600,60,"PIT-11","bar",2],["FIC-11.PV",730,60,"FIC-11","m3/h",2],["CALC-PUMPEFF",585,115,"Pump eff.","%",1],["FIC-11.SP",730,115,"FIC-11 SP","m3/h",2],
+ ["SI-S1",745,200,"SI-S1","%",1],
+ ["DIT-1",880,250,"DIT-1","kg/m3",0],["LIC-1.PV",880,305,"LIC-1","m",2],["SI-STP",880,360,"SI-STP","%",0],["JI-A1",880,415,"JI-A1","kW",2],
+];
+function mimic(){
+  const s=[];
+  s.push('<path class="eq" d="M20 330 L180 330 L160 470 L40 470 Z"/><path class="liq" d="M26 360 L174 360 L160 470 L40 470 Z"/>');
+  s.push('<text class="t" x="30" y="318">Open pit</text>');
+  s.push('<path class="w" d="M100 424 V230 H585 V270 H600"/>');
+  s.push('<circle class="eq" cx="100" cy="440" r="17"/><text class="t" x="94" y="446">P</text>');
+  s.push('<text class="s" x="112" y="222">pit pumps to 10"-CTW-003</text>');
+  s.push('<rect class="eq" x="600" y="250" width="190" height="230" rx="18"/><rect class="liq" x="602" y="290" width="186" height="188" rx="16"/>');
+  s.push('<text class="t" x="735" y="468">RX-1</text>');
+  s.push('<path class="w" d="M790 300 H830 V545 H880"/><text class="s" x="760" y="545" text-anchor="end"></text><text class="s" x="840" y="535">to ponds</text>');
+  s.push('<rect class="eq" x="860" y="40" width="120" height="170" rx="14"/><rect class="liq" style="fill:var(--lime)" x="862" y="90" width="116" height="118" rx="12"/>');
+  s.push('<text class="t" x="866" y="30">Storage 1</text>');
+  s.push('<path class="l" d="M860 175 H818"/><path class="l" d="M782 175 H700 V330"/><circle class="eq" cx="800" cy="175" r="18"/><text class="t" x="787" y="181">PC</text>');
+  s.push('<text class="s" x="585" y="28">Injection Pump 1, 4"-LS-011</text>');
+  for(const [t,x,y,l,u] of BOX){
+    s.push(`<text class="tag" x="${x}" y="${y-5}">${l}${u?' '+u:''}</text><rect class="vb" id="b-${t}" x="${x}" y="${y}" width="${BW}" height="${BH}" rx="3"/><text class="v" id="v-${t}" x="${x+BW-7}" y="${y+21}" text-anchor="end">-</text>`);
+  }
+  $('mimic').innerHTML=s.join('');
+}
+
+// [tag, colour, axis]: series on the same axis share one scale
+const TR=[
+ ["Reactor pH",[["AIC-12.PV","var(--ink)",0],["AIT-13","var(--benign)",0],["AIC-12.SP","var(--sp)",0]]],
+ ["Lime slurry",[["FIC-11.PV","var(--lime)",0],["FIC-11.SP","var(--sp)",0],["SI-S1","var(--ink)",1]]],
+ ["Feed and pit pumps",[["FIC-1.PV","var(--water)",0],["SI-15","var(--ink)",1],["PIT-10","var(--fault)",2]]],
+ ["Storage 1",[["LIC-1.PV","var(--lime)",0],["DIT-1","var(--ink)",1],["JI-A1","var(--benign)",2]]],
+];
+function trendsHTML(){
+  $('trends').innerHTML=TR.map((t,i)=>`<div class="tr"><h3>${t[0]} ${t[1].map(s=>`<span><i style="background:${s[1]}"></i>${s[0]}</span>`).join('')}</h3><canvas id="c${i}"></canvas></div>`).join('');
+}
+const resolved={};
+function col(v){if(!resolved[v]){const e=document.createElement('i');e.style.color=v;document.body.appendChild(e);resolved[v]=getComputedStyle(e).color;e.remove()}return resolved[v]}
+function draw(){
+  const i1=Math.floor(pos),i0=Math.max(0,i1-W);
+  TR.forEach((t,k)=>{
+    const c=$('c'+k),w=c.clientWidth,h=c.clientHeight,dpr=devicePixelRatio||1;
+    if(c.width!==w*dpr){c.width=w*dpr;c.height=h*dpr}
+    const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+    g.strokeStyle=col('var(--line)');g.globalAlpha=.25;g.lineWidth=1;
+    for(let d=0;d<=3;d++){const x=w*(1-d*288/W);g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}
+    g.globalAlpha=1;
+    const rg={};
+    for(const [tag,,ax] of t[1]){const a=T[tag],r=rg[ax]||(rg[ax]=[Infinity,-Infinity]);for(let i=i0;i<=i1;i++){const v=a[i];if(v<r[0])r[0]=v;if(v>r[1])r[1]=v}}
+    t[1].forEach(([tag,cv,ax])=>{
+      const a=T[tag];let [lo,hi]=rg[ax];
+      const pad=(hi-lo)*.12||Math.abs(hi)*.01||1;lo-=pad;hi+=pad;
+      g.strokeStyle=col(cv);g.lineWidth=1.6;g.beginPath();
+      for(let i=i0;i<=i1;i++){const x=w-(i1-i)/W*w,y=h-(a[i]-lo)/(hi-lo)*h;i===i0?g.moveTo(x,y):g.lineTo(x,y)}
+      g.stroke();
+    });
+    g.fillStyle=col('var(--sub)');g.font='12px "IBM Plex Sans",sans-serif';
+    g.fillText('-3 d',4,h-4);g.fillText('now',w-28,h-4);
+  });
+}
+
+function fmt(v,d){return d?v.toFixed(d):String(Math.round(v))}
+function update(){
+  const i=Math.min(N-1,Math.floor(pos));
+  const t=new Date(Date.parse(D.t0)+i*300e3);
+  $('clock').firstChild.nodeValue=t.toISOString().slice(0,16).replace('T',' ')+' UTC';
+  $('day').textContent='Day '+(i/288+1).toFixed(1)+' of 90';
+  for(const [tag,,, ,,dp] of BOX){
+    const v=T[tag][i],b=$('b-'+tag);
+    $('v-'+tag).textContent=tag==="AIC-12.MODE"?(v>=1.5?"CAS":v>=0.5?"AUTO":"MAN"):fmt(v,dp);
+    let cls='vb';
+    if(tag==="AIC-12.MODE"){if(v<0.5)cls+=' r'}
+    else{const z=Math.abs(v-base[tag][0])/base[tag][1];if(z>4)cls+=' a'}
+    b.setAttribute('class',cls);
+  }
+  $('scrub').value=i;
+  eventCard(i*300);
+  draw();
+}
+let lastEv=null;
+function eventCard(s){
+  const e=D.events.find(e=>s>=e.s&&s<e.e);const rev=$('reveal').checked;
+  const key=(e?e.id:'none')+rev;if(key===lastEv)return;lastEv=key;
+  const el=$('event');
+  if(!e){const nx=D.events.find(x=>x.s>s);el.innerHTML=`<h2><span class="state n">Normal</span>No event in progress</h2><p>${s<14*86400?'The first 14 days are a clean baseline. ':''}${nx?'Next event in '+((nx.s-s)/86400).toFixed(1)+' days.':'No more events in the record.'}</p>`;return}
+  const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  if(!e.fault){el.innerHTML=`<h2><span class="state b">${esc(e.id)}</span>${esc(e.cause)}</h2><p>First visible on <b>${esc(e.tag)}</b>. Loops stay in their normal modes and the plant responds as designed.</p>`;return}
+  el.innerHTML=`<h2><span class="state f">${esc(e.id)}</span>${esc(e.symptom||'Fault in progress')}</h2>
+   <p>First tag to move: <b>${esc(e.tag)}</b>. Root cause: ${rev?'<b>'+esc(e.cause)+'</b>':'<span class="hidden">hidden. Tick "Show root causes" to reveal it.</span>'}</p>
+   ${rev&&e.ev.length?'<ul>'+e.ev.map(x=>`<li><b>${esc(x[0])}</b> ${esc(x[1])}: ${esc(x[2])}</li>`).join('')+'</ul>':''}`;
+}
+function timeline(){
+  const tl=$('tl'),tot=N*300;
+  const bands=['<div class="base" style="width:'+(14*86400/tot*100)+'%" title="Clean baseline"></div>'];
+  D.events.forEach((e,k)=>{bands.push(`<div class="band ${e.fault?'f':'b'}" data-k="${k}" style="left:${e.s/tot*100}%;width:${Math.max(.4,(e.e-e.s)/tot*100)}%" title="${e.id}"></div><span class="lab" style="left:calc(${e.s/tot*100}% + 3px)">${e.id.replace('EP-00','').replace('BEN-00','B')}</span>`)});
+  tl.insertAdjacentHTML('afterbegin',bands.join(''));
+  tl.addEventListener('click',ev=>{const b=ev.target.closest('.band');if(b){jump(D.events[+b.dataset.k])}});
+}
+function jump(e){pos=Math.max(0,e.s/300-288);update()}
+function frame(ts){
+  const dt=last?Math.min(.1,(ts-last)/1000):0;last=ts;
+  if(playing){pos+=dt*+$('speed').value;if(pos>=N-1){pos=N-1;playing=false;$('play').textContent='Play'}update()}
+  requestAnimationFrame(frame);
+}
+function start(){
+  N=D.n;T=D.tags;
+  const nb=14*288;
+  for(const k in T){const a=T[k].slice(0,nb);const m=a.reduce((x,y)=>x+y,0)/nb;const sd=Math.sqrt(a.reduce((x,y)=>x+(y-m)**2,0)/nb)||1e-6;base[k]=[m,sd]}
+  // controllers and setpoints are not alarmed on deviation
+  for(const k of ["FIC-11.SP"])base[k]=[0,1e9];
+  mimic();trendsHTML();timeline();
+  $('scrub').max=N-1;pos=11*288;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){playing=false;$('play').textContent='Play'}
+  $('loading').hidden=true;$('app').hidden=false;
+  $('play').onclick=()=>{playing=!playing;if(pos>=N-1)pos=0;$('play').textContent=playing?'Pause':'Play'};
+  $('scrub').oninput=e=>{pos=+e.target.value;update()};
+  $('reveal').onchange=()=>{lastEv=null;update()};
+  const ref=()=>(Math.floor(pos)+288)*300;
+  $('next').onclick=()=>{const e=D.events.find(x=>x.s>ref()+600);if(e)jump(e)};
+  $('prev').onclick=()=>{const es=D.events.filter(x=>x.s<ref()-600);if(es.length)jump(es[es.length-1])};
+  const ro=new ResizeObserver(draw);ro.observe($('trends'));
+  update();requestAnimationFrame(frame);
+}
+load().then(d=>{D=d;start()}).catch(err=>{$('loading').textContent='Could not load the data: '+err.message});
+}
+</script>
+</body>
+</html>
