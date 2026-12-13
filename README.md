@@ -17,4 +17,4 @@ Manitoba ECC.
 
 A HistorianSim plant, `ruttan_lime_reactor`: Reactor 1 with its pit pumps, lime
 slurry system and pH cascade, a 20-cause fault catalog and a 90-day benchmark
-scenario `ruttan-rca`. (In progress.)
+scenario `ruttan-rca`. The generated dataset and its validation (plots, blind test 25/27) are in `part2_historiansim/dataset/`.
