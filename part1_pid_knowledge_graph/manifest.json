@@ -1,0 +1,1449 @@
+{
+  "source_pdf": "/home/user/scotai/ruttan/ruttan_wtp.pdf",
+  "plant_id": "ruttan_mine_wtp",
+  "plant_name": "Ruttan Mine WTP",
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 1083,
+      "path_objects": 19,
+      "text_objects": 44,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 2,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2949,
+      "path_objects": 18,
+      "text_objects": 79,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 3,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2484,
+      "path_objects": 18,
+      "text_objects": 76,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 4,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2620,
+      "path_objects": 18,
+      "text_objects": 110,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 5,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 3002,
+      "path_objects": 18,
+      "text_objects": 83,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 6,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 3024,
+      "path_objects": 18,
+      "text_objects": 88,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 7,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 3094,
+      "path_objects": 18,
+      "text_objects": 80,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 8,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2099,
+      "path_objects": 78,
+      "text_objects": 84,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 9,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 1831,
+      "path_objects": 210,
+      "text_objects": 104,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 10,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2070,
+      "path_objects": 97,
+      "text_objects": 79,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 11,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2138,
+      "path_objects": 18,
+      "text_objects": 55,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 12,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 1493,
+      "path_objects": 21,
+      "text_objects": 183,
+      "image_objects": 7,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        109,
+        32
+      ],
+      "effective_image_dpi": 71.4,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 13,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 7,
+      "path_objects": 1,
+      "text_objects": 3,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 14,
+      "width_pt": 1224.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 1016,
+      "path_objects": 468,
+      "text_objects": 119,
+      "image_objects": 18,
+      "max_image_coverage": 0.174,
+      "image_px": [
+        468,
+        360
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 15,
+      "width_pt": 1224.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 1598,
+      "path_objects": 1479,
+      "text_objects": 165,
+      "image_objects": 33,
+      "max_image_coverage": 0.174,
+      "image_px": [
+        468,
+        360
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 16,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 36,
+      "path_objects": 1,
+      "text_objects": 4,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 17,
+      "width_pt": 2590.0,
+      "height_pt": 1731.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2590,
+        1731
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 18,
+      "width_pt": 2589.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2589,
+        1728
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 19,
+      "width_pt": 2589.0,
+      "height_pt": 1727.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2589,
+        1728
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 20,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 36,
+      "path_objects": 1,
+      "text_objects": 4,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 21,
+      "width_pt": 2588.0,
+      "height_pt": 1730.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2588,
+        1730
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 22,
+      "width_pt": 2588.0,
+      "height_pt": 1727.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2588,
+        1727
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 23,
+      "width_pt": 2589.0,
+      "height_pt": 1730.0,
+      "pdf_rotation": 0,
+      "text_chars": 0,
+      "path_objects": 2,
+      "text_objects": 0,
+      "image_objects": 1,
+      "max_image_coverage": 1.001,
+      "image_px": [
+        2589,
+        1730
+      ],
+      "effective_image_dpi": 72.0,
+      "page_class": "raster",
+      "route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "low scan resolution (~72 dpi): small text may be illegible; record unreadable items in 'unreadable'"
+      ]
+    },
+    {
+      "page": 24,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 36,
+      "path_objects": 1,
+      "text_objects": 4,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 25,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 15711,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 26,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 442,
+      "path_objects": 13961,
+      "text_objects": 24,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 27,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 13769,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 28,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 46533,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 29,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 8457,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 30,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 8559,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 31,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 3699,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 32,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 9883,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 33,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 7282,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        213
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 34,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 7305,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 35,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 8573,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 36,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 156,
+      "path_objects": 11771,
+      "text_objects": 10,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 37,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 198,
+      "path_objects": 29152,
+      "text_objects": 15,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 38,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 224,
+      "path_objects": 10174,
+      "text_objects": 22,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 39,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 194,
+      "path_objects": 6327,
+      "text_objects": 16,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 40,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 10719,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 41,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 13555,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 42,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 8791,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 43,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 4232,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 44,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 4885,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 45,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 6637,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 46,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 5702,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 47,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 4284,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 48,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 5813,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 49,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 5795,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        213,
+        41
+      ],
+      "effective_image_dpi": 71.8,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 50,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 3000,
+      "path_objects": 2978,
+      "text_objects": 431,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": 0,
+      "notes": [],
+      "rotation_source": "default (unverified)",
+      "rendered": {
+        "width": 5000,
+        "height": 3236,
+        "tiles": 12,
+        "non_blank_tiles": 12
+      }
+    },
+    {
+      "page": 51,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 2754,
+      "path_objects": 1912,
+      "text_objects": 405,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": 0,
+      "notes": [],
+      "rotation_source": "default (unverified)",
+      "rendered": {
+        "width": 5000,
+        "height": 3236,
+        "tiles": 12,
+        "non_blank_tiles": 12
+      }
+    },
+    {
+      "page": 52,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 15194,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 53,
+      "width_pt": 2592.0,
+      "height_pt": 1728.0,
+      "pdf_rotation": 0,
+      "text_chars": 154,
+      "path_objects": 10216,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        214,
+        41
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 54,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 13616,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 55,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 9148,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 56,
+      "width_pt": 2448.0,
+      "height_pt": 1584.0,
+      "pdf_rotation": 270,
+      "text_chars": 154,
+      "path_objects": 7437,
+      "text_objects": 8,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        41,
+        214
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": []
+    },
+    {
+      "page": 57,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 37,
+      "path_objects": 1,
+      "text_objects": 4,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 58,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 404,
+      "path_objects": 3402,
+      "text_objects": 16,
+      "image_objects": 1,
+      "max_image_coverage": 0.002,
+      "image_px": [
+        13,
+        89
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 59,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 0,
+      "path_objects": 77026,
+      "text_objects": 0,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 60,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 0,
+      "path_objects": 23749,
+      "text_objects": 0,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 61,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 0,
+      "path_objects": 30764,
+      "text_objects": 0,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 62,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 0,
+      "path_objects": 18268,
+      "text_objects": 0,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 63,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "pdf_rotation": 90,
+      "text_chars": 0,
+      "path_objects": 17487,
+      "text_objects": 0,
+      "image_objects": 0,
+      "max_image_coverage": 0.0,
+      "image_px": null,
+      "effective_image_dpi": null,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 64,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 43,
+      "path_objects": 1,
+      "text_objects": 5,
+      "image_objects": 1,
+      "max_image_coverage": 0.005,
+      "image_px": [
+        72,
+        34
+      ],
+      "effective_image_dpi": 71.9,
+      "page_class": "vector_outlined",
+      "route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 65,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 126,
+      "path_objects": 69,
+      "text_objects": 55,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 66,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2916,
+      "path_objects": 11,
+      "text_objects": 242,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 67,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2530,
+      "path_objects": 11,
+      "text_objects": 162,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 68,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2397,
+      "path_objects": 11,
+      "text_objects": 124,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 69,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 2279,
+      "path_objects": 11,
+      "text_objects": 177,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    },
+    {
+      "page": 70,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "pdf_rotation": 0,
+      "text_chars": 671,
+      "path_objects": 11,
+      "text_objects": 63,
+      "image_objects": 2,
+      "max_image_coverage": 0.007,
+      "image_px": [
+        103,
+        33
+      ],
+      "effective_image_dpi": 72.1,
+      "page_class": "vector_text",
+      "route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
+      "rotation": null,
+      "notes": [
+        "page is smaller than a typical drawing sheet; the drawing was probably reduced, so render at high resolution"
+      ]
+    }
+  ],
+  "selected_pages": [
+    50,
+    51
+  ]
+}

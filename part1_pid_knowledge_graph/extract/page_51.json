@@ -1,0 +1,1838 @@
+{
+ "schema_version": "1.0",
+ "page": 51,
+ "sheet": {
+  "drawing_number": "M702",
+  "title": "P&ID PUMPING STATIONS",
+  "revision": "0",
+  "drawing_type": "pid",
+  "issue_status": "as-built (issued as-built 23/10/26; field observations 2023/07/11)",
+  "legend_notes": [
+   "Drawing 21-1357-001 M702, Contract C-700; details 1 Pumping Station 1, 2 Pumping Station 2, 3 Mill Pond discharge, 4 surge anticipating relief valve",
+   "Ruttan open pit operating range EL 245.0 - 280.0 MASL; Ruttan Lake EL 284.49 max / 245.0 min",
+   "Brehaut Lake discharge drawn dashed grey and marked (FUTURE)",
+   "Pump riser and tap line numbers (6\"/8\"-CTW-007..010) are not consistent between pumps as printed"
+  ]
+ },
+ "equipment": [
+  {
+   "id": "PU-1",
+   "kind": "pump",
+   "confidence": 0.95,
+   "tag": "PU-1",
+   "name": "SUBMERSIBLE PUMP W/INTEGRAL CHECK VALVE (Pumping Station 1, Ruttan open pit)",
+   "bbox": [
+    0.521,
+    0.62,
+    0.545,
+    0.72
+   ],
+   "attributes": {
+    "type": "submersible, VFD (speed control)",
+    "pit_level_range": "EL 245.0 - 280.0 MASL"
+   }
+  },
+  {
+   "id": "PU-2",
+   "kind": "pump",
+   "confidence": 0.95,
+   "tag": "PU-2",
+   "name": "SUBMERSIBLE PUMP W/INTEGRAL CHECK VALVE (Pumping Station 1, Ruttan open pit)",
+   "bbox": [
+    0.578,
+    0.62,
+    0.602,
+    0.72
+   ],
+   "attributes": {
+    "type": "submersible, VFD (speed control)",
+    "pit_level_range": "EL 245.0 - 280.0 MASL"
+   }
+  },
+  {
+   "id": "PU-14",
+   "kind": "pump",
+   "confidence": 0.95,
+   "tag": "PU-14",
+   "name": "SUBMERSIBLE PUMP W/INTEGRAL CHECK VALVE (Pumping Station 1, Ruttan open pit)",
+   "bbox": [
+    0.631,
+    0.62,
+    0.655,
+    0.72
+   ],
+   "attributes": {
+    "type": "submersible, VFD (speed control)",
+    "pit_level_range": "EL 245.0 - 280.0 MASL"
+   }
+  },
+  {
+   "id": "PU-15",
+   "kind": "pump",
+   "confidence": 0.95,
+   "tag": "PU-15",
+   "name": "SUBMERSIBLE PUMP W/INTEGRAL CHECK VALVE (Pumping Station 1, Ruttan open pit)",
+   "bbox": [
+    0.695,
+    0.62,
+    0.719,
+    0.72
+   ],
+   "attributes": {
+    "type": "submersible, VFD (speed control)",
+    "pit_level_range": "EL 245.0 - 280.0 MASL"
+   }
+  },
+  {
+   "id": "PU-3",
+   "kind": "centrifugal_pump",
+   "confidence": 0.95,
+   "tag": "PU-3",
+   "name": "PUMP PU-3 (Pumping Station 2, in sea can)",
+   "bbox": [
+    0.65,
+    0.16,
+    0.68,
+    0.21
+   ],
+   "attributes": {
+    "capacity": "100 GPM",
+    "head": "20 PSI"
+   }
+  },
+  {
+   "id": "PU-4",
+   "kind": "centrifugal_pump",
+   "confidence": 0.95,
+   "tag": "PU-4",
+   "name": "PUMP PU-4 (Pumping Station 2)",
+   "bbox": [
+    0.69,
+    0.16,
+    0.72,
+    0.21
+   ],
+   "attributes": {
+    "capacity": "100 GPM",
+    "head": "20 PSI"
+   }
+  },
+  {
+   "id": "RWP",
+   "kind": "pond",
+   "confidence": 0.9,
+   "name": "RAW WATER POND",
+   "bbox": [
+    0.62,
+    0.03,
+    0.77,
+    0.08
+   ]
+  },
+  {
+   "id": "MILLPOND",
+   "kind": "pond",
+   "confidence": 0.9,
+   "name": "MILL POND",
+   "bbox": [
+    0.43,
+    0.1,
+    0.53,
+    0.16
+   ],
+   "attributes": {
+    "level": "EL 285.76m"
+   }
+  },
+  {
+   "id": "MPS",
+   "kind": "package_unit",
+   "confidence": 0.85,
+   "name": "VENDOR SKID - MOBILE PUMP STATION",
+   "bbox": [
+    0.74,
+    0.21,
+    0.78,
+    0.24
+   ]
+  }
+ ],
+ "components": [
+  {
+   "id": "RD-PU-1",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "8\"x6\"",
+   "bbox": [
+    0.525,
+    0.59,
+    0.541,
+    0.61
+   ]
+  },
+  {
+   "id": "RD-PU-2",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "8\"x6\"",
+   "bbox": [
+    0.582,
+    0.59,
+    0.598,
+    0.61
+   ]
+  },
+  {
+   "id": "RD-PU-14",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "8\"x6\"",
+   "bbox": [
+    0.635,
+    0.59,
+    0.651,
+    0.61
+   ]
+  },
+  {
+   "id": "RD-PU-15",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "8\"x6\"",
+   "bbox": [
+    0.699,
+    0.59,
+    0.715,
+    0.61
+   ]
+  },
+  {
+   "id": "RD-PU1-H",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x10\" / 10\"x8\"",
+   "bbox": [
+    0.53,
+    0.42,
+    0.54,
+    0.46
+   ]
+  },
+  {
+   "id": "RD-PU14-H",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x10\" / 10\"x8\"",
+   "bbox": [
+    0.64,
+    0.42,
+    0.65,
+    0.46
+   ]
+  },
+  {
+   "id": "RD-PU2-H",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x10\" / 10\"x8\"",
+   "bbox": [
+    0.57,
+    0.34,
+    0.59,
+    0.38
+   ]
+  },
+  {
+   "id": "RD-PU15-H",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x8\"",
+   "bbox": [
+    0.68,
+    0.33,
+    0.69,
+    0.34
+   ]
+  },
+  {
+   "id": "CAP-UH1",
+   "kind": "blind",
+   "confidence": 0.85,
+   "size": "8\"",
+   "bbox": [
+    0.52,
+    0.34,
+    0.54,
+    0.38
+   ],
+   "notes": "spare 8\" tap (14\"x10\", 10\"x8\", capped)"
+  },
+  {
+   "id": "CAP-UH2",
+   "kind": "blind",
+   "confidence": 0.85,
+   "size": "8\"",
+   "bbox": [
+    0.63,
+    0.34,
+    0.66,
+    0.38
+   ],
+   "notes": "spare 8\" tap (14\"x10\", 10\"x8\", capped)"
+  },
+  {
+   "id": "CAP-LH1",
+   "kind": "blind",
+   "confidence": 0.85,
+   "size": "8\"",
+   "bbox": [
+    0.57,
+    0.42,
+    0.59,
+    0.46
+   ],
+   "notes": "spare 8\" tap (14\"x10\", 10\"x8\", capped)"
+  },
+  {
+   "id": "CAP-LH2",
+   "kind": "blind",
+   "confidence": 0.85,
+   "size": "8\"",
+   "bbox": [
+    0.66,
+    0.41,
+    0.68,
+    0.43
+   ],
+   "notes": "header end 14\"x8\" capped"
+  },
+  {
+   "id": "GV-SR3",
+   "kind": "gate_valve",
+   "confidence": 0.85,
+   "size": "2\"",
+   "bbox": [
+    0.39,
+    0.48,
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "id": "SRV-3",
+   "kind": "relief_valve",
+   "confidence": 0.85,
+   "size": "2 1/2\"",
+   "bbox": [
+    0.4,
+    0.48,
+    0.42,
+    0.5
+   ],
+   "notes": "SURGE ANTICIPATING RELIEF VALVE (SINGER 106-RPS-L&H 2 1/2\") with low/high surge pressure pilots"
+  },
+  {
+   "id": "GV-SR4",
+   "kind": "gate_valve",
+   "confidence": 0.85,
+   "size": "2\"",
+   "bbox": [
+    0.4,
+    0.44,
+    0.41,
+    0.46
+   ]
+  },
+  {
+   "id": "SRV-4",
+   "kind": "relief_valve",
+   "confidence": 0.85,
+   "size": "2 1/2\"",
+   "bbox": [
+    0.42,
+    0.44,
+    0.44,
+    0.46
+   ],
+   "notes": "SURGE ANTICIPATING RELIEF VALVE (SINGER 106-RPS-L&H 2 1/2\") with low/high surge pressure pilots"
+  },
+  {
+   "id": "FV-3",
+   "kind": "check_valve",
+   "confidence": 0.9,
+   "size": "4\"",
+   "bbox": [
+    0.65,
+    0.05,
+    0.66,
+    0.07
+   ],
+   "notes": "4\" FOOT VALVE"
+  },
+  {
+   "id": "FV-4",
+   "kind": "check_valve",
+   "confidence": 0.9,
+   "size": "4\"",
+   "bbox": [
+    0.69,
+    0.05,
+    0.7,
+    0.07
+   ],
+   "notes": "4\" FOOT VALVE"
+  },
+  {
+   "id": "CV-PU3",
+   "kind": "check_valve",
+   "confidence": 0.9,
+   "size": "4\"",
+   "bbox": [
+    0.66,
+    0.21,
+    0.67,
+    0.23
+   ]
+  },
+  {
+   "id": "CV-PU4",
+   "kind": "check_valve",
+   "confidence": 0.9,
+   "size": "4\"",
+   "bbox": [
+    0.69,
+    0.21,
+    0.7,
+    0.23
+   ]
+  },
+  {
+   "id": "GV-RW5",
+   "kind": "gate_valve",
+   "confidence": 0.9,
+   "size": "4\"",
+   "bbox": [
+    0.69,
+    0.23,
+    0.7,
+    0.25
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "SC-1",
+   "tag": "SC-1",
+   "location": "field",
+   "bbox": [
+    0.403,
+    0.57,
+    0.427,
+    0.61
+   ],
+   "confidence": 0.9,
+   "name": "speed control (VFD) PU-1"
+  },
+  {
+   "id": "HS-1A",
+   "tag": "HS-1A",
+   "location": "field",
+   "bbox": [
+    0.378,
+    0.54,
+    0.402,
+    0.58
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (local)"
+  },
+  {
+   "id": "YSX-1A",
+   "tag": "YSX-1A",
+   "location": "field",
+   "bbox": [
+    0.403,
+    0.54,
+    0.427,
+    0.58
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-1"
+   },
+   "name": "event switch - FAULT (from VFD)"
+  },
+  {
+   "id": "YSX-1B",
+   "tag": "YSX-1B",
+   "location": "field",
+   "bbox": [
+    0.403,
+    0.52,
+    0.427,
+    0.56
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-1"
+   },
+   "name": "event switch - RUN STATUS (from VFD)"
+  },
+  {
+   "id": "XC-1A",
+   "tag": "XC-1A",
+   "location": "local_panel",
+   "bbox": [
+    0.338,
+    0.57,
+    0.362,
+    0.61
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "XC-1B",
+   "tag": "XC-1B",
+   "location": "main_panel",
+   "bbox": [
+    0.308,
+    0.58,
+    0.332,
+    0.62
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "HS-1B",
+   "tag": "HS-1B",
+   "location": "main_panel",
+   "bbox": [
+    0.278,
+    0.58,
+    0.302,
+    0.62
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (remote)"
+  },
+  {
+   "id": "SK-1",
+   "tag": "SK-1",
+   "location": "main_panel",
+   "bbox": [
+    0.278,
+    0.6,
+    0.302,
+    0.64
+   ],
+   "confidence": 0.9,
+   "name": "speed control station"
+  },
+  {
+   "id": "YI-1B",
+   "tag": "YI-1B",
+   "location": "main_panel",
+   "bbox": [
+    0.278,
+    0.62,
+    0.302,
+    0.66
+   ],
+   "confidence": 0.9,
+   "name": "event indicator - RUN STATUS"
+  },
+  {
+   "id": "YAX-1A",
+   "tag": "YAX-1A",
+   "location": "main_panel",
+   "bbox": [
+    0.278,
+    0.64,
+    0.302,
+    0.68
+   ],
+   "confidence": 0.9,
+   "name": "event alarm - FAULT"
+  },
+  {
+   "id": "SC-2",
+   "tag": "SC-2",
+   "location": "field",
+   "bbox": [
+    0.513,
+    0.71,
+    0.537,
+    0.75
+   ],
+   "confidence": 0.9,
+   "name": "speed control (VFD) PU-2"
+  },
+  {
+   "id": "HS-2A",
+   "tag": "HS-2A",
+   "location": "field",
+   "bbox": [
+    0.488,
+    0.68,
+    0.512,
+    0.72
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (local)"
+  },
+  {
+   "id": "YSX-2A",
+   "tag": "YSX-2A",
+   "location": "field",
+   "bbox": [
+    0.513,
+    0.68,
+    0.537,
+    0.72
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-2"
+   },
+   "name": "event switch - FAULT (from VFD)"
+  },
+  {
+   "id": "YSX-2B",
+   "tag": "YSX-2B",
+   "location": "field",
+   "bbox": [
+    0.513,
+    0.66,
+    0.537,
+    0.7
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-2"
+   },
+   "name": "event switch - RUN STATUS (from VFD)"
+  },
+  {
+   "id": "XC-2A",
+   "tag": "XC-2A",
+   "location": "local_panel",
+   "bbox": [
+    0.448,
+    0.71,
+    0.472,
+    0.75
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "XC-2B",
+   "tag": "XC-2B",
+   "location": "main_panel",
+   "bbox": [
+    0.428,
+    0.71,
+    0.452,
+    0.75
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "HS-2B",
+   "tag": "HS-2B",
+   "location": "main_panel",
+   "bbox": [
+    0.398,
+    0.71,
+    0.422,
+    0.75
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (remote)"
+  },
+  {
+   "id": "SK-2",
+   "tag": "SK-2",
+   "location": "main_panel",
+   "bbox": [
+    0.398,
+    0.73,
+    0.422,
+    0.77
+   ],
+   "confidence": 0.9,
+   "name": "speed control station"
+  },
+  {
+   "id": "YI-2B",
+   "tag": "YI-2B",
+   "location": "main_panel",
+   "bbox": [
+    0.398,
+    0.75,
+    0.422,
+    0.79
+   ],
+   "confidence": 0.9,
+   "name": "event indicator - RUN STATUS"
+  },
+  {
+   "id": "YAX-2A",
+   "tag": "YAX-2A",
+   "location": "main_panel",
+   "bbox": [
+    0.398,
+    0.77,
+    0.422,
+    0.81
+   ],
+   "confidence": 0.9,
+   "name": "event alarm - FAULT"
+  },
+  {
+   "id": "SC-14",
+   "tag": "SC-14",
+   "location": "field",
+   "bbox": [
+    0.543,
+    0.8,
+    0.567,
+    0.84
+   ],
+   "confidence": 0.9,
+   "name": "speed control (VFD) PU-14"
+  },
+  {
+   "id": "HS-14A",
+   "tag": "HS-14A",
+   "location": "field",
+   "bbox": [
+    0.518,
+    0.77,
+    0.542,
+    0.81
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (local)"
+  },
+  {
+   "id": "YSX-14A",
+   "tag": "YSX-14A",
+   "location": "field",
+   "bbox": [
+    0.543,
+    0.77,
+    0.567,
+    0.81
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-14"
+   },
+   "name": "event switch - FAULT (from VFD)"
+  },
+  {
+   "id": "YSX-14B",
+   "tag": "YSX-14B",
+   "location": "field",
+   "bbox": [
+    0.543,
+    0.75,
+    0.567,
+    0.79
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-14"
+   },
+   "name": "event switch - RUN STATUS (from VFD)"
+  },
+  {
+   "id": "XC-14A",
+   "tag": "XC-14A",
+   "location": "local_panel",
+   "bbox": [
+    0.478,
+    0.8,
+    0.502,
+    0.84
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "XC-14B",
+   "tag": "XC-14B",
+   "location": "main_panel",
+   "bbox": [
+    0.438,
+    0.8,
+    0.462,
+    0.84
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "HS-14B",
+   "tag": "HS-14B",
+   "location": "main_panel",
+   "bbox": [
+    0.408,
+    0.8,
+    0.432,
+    0.84
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (remote)"
+  },
+  {
+   "id": "SK-14",
+   "tag": "SK-14",
+   "location": "main_panel",
+   "bbox": [
+    0.408,
+    0.82,
+    0.432,
+    0.86
+   ],
+   "confidence": 0.9,
+   "name": "speed control station"
+  },
+  {
+   "id": "YI-14B",
+   "tag": "YI-14B",
+   "location": "main_panel",
+   "bbox": [
+    0.408,
+    0.84,
+    0.432,
+    0.88
+   ],
+   "confidence": 0.9,
+   "name": "event indicator - RUN STATUS"
+  },
+  {
+   "id": "YAX-14A",
+   "tag": "YAX-14A",
+   "location": "main_panel",
+   "bbox": [
+    0.408,
+    0.86,
+    0.432,
+    0.9
+   ],
+   "confidence": 0.9,
+   "name": "event alarm - FAULT"
+  },
+  {
+   "id": "SC-15",
+   "tag": "SC-15",
+   "location": "field",
+   "bbox": [
+    0.703,
+    0.79,
+    0.727,
+    0.83
+   ],
+   "confidence": 0.9,
+   "name": "speed control (VFD) PU-15"
+  },
+  {
+   "id": "HS-15A",
+   "tag": "HS-15A",
+   "location": "field",
+   "bbox": [
+    0.678,
+    0.76,
+    0.702,
+    0.8
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (local)"
+  },
+  {
+   "id": "YSX-15A",
+   "tag": "YSX-15A",
+   "location": "field",
+   "bbox": [
+    0.703,
+    0.76,
+    0.727,
+    0.8
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-15"
+   },
+   "name": "event switch - FAULT (from VFD)"
+  },
+  {
+   "id": "YSX-15B",
+   "tag": "YSX-15B",
+   "location": "field",
+   "bbox": [
+    0.703,
+    0.74,
+    0.727,
+    0.78
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "item": "PU-15"
+   },
+   "name": "event switch - RUN STATUS (from VFD)"
+  },
+  {
+   "id": "XC-15A",
+   "tag": "XC-15A",
+   "location": "local_panel",
+   "bbox": [
+    0.638,
+    0.79,
+    0.662,
+    0.83
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "XC-15B",
+   "tag": "XC-15B",
+   "location": "main_panel",
+   "bbox": [
+    0.818,
+    0.78,
+    0.842,
+    0.82
+   ],
+   "confidence": 0.9,
+   "name": "control panel"
+  },
+  {
+   "id": "HS-15B",
+   "tag": "HS-15B",
+   "location": "main_panel",
+   "bbox": [
+    0.788,
+    0.78,
+    0.812,
+    0.82
+   ],
+   "confidence": 0.9,
+   "name": "hand switch start/stop (remote)"
+  },
+  {
+   "id": "SK-15",
+   "tag": "SK-15",
+   "location": "main_panel",
+   "bbox": [
+    0.788,
+    0.8,
+    0.812,
+    0.84
+   ],
+   "confidence": 0.9,
+   "name": "speed control station"
+  },
+  {
+   "id": "YI-15B",
+   "tag": "YI-15B",
+   "location": "main_panel",
+   "bbox": [
+    0.788,
+    0.82,
+    0.812,
+    0.86
+   ],
+   "confidence": 0.9,
+   "name": "event indicator - RUN STATUS"
+  },
+  {
+   "id": "YAX-15A",
+   "tag": "YAX-15A",
+   "location": "main_panel",
+   "bbox": [
+    0.788,
+    0.84,
+    0.812,
+    0.88
+   ],
+   "confidence": 0.9,
+   "name": "event alarm - FAULT"
+  },
+  {
+   "id": "HS-P3",
+   "tag": "HS-P3",
+   "location": "field",
+   "bbox": [
+    0.62,
+    0.18,
+    0.64,
+    0.21
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (PU-3)"
+  },
+  {
+   "id": "HS-P4",
+   "tag": "HS-P4",
+   "location": "field",
+   "bbox": [
+    0.72,
+    0.17,
+    0.74,
+    0.2
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (PU-4)"
+  },
+  {
+   "id": "PI-SR",
+   "location": "field",
+   "bbox": [
+    0.3,
+    0.83,
+    0.31,
+    0.85
+   ],
+   "confidence": 0.7,
+   "measures": {
+    "line": "L13",
+    "after": "GV-SR3"
+   },
+   "name": "pressure gauge (surge relief detail, typ.)",
+   "notes": "Untagged gauge in detail 4, typical of both relief valves",
+   "function": "PI"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "from": "B-PIT",
+   "to": "PU-1",
+   "path": [],
+   "flow_direction": "inferred",
+   "confidence": 0.8,
+   "service": "CTW",
+   "notes": "Submersible pump suction in pit"
+  },
+  {
+   "id": "L2",
+   "from": "B-PIT",
+   "to": "PU-2",
+   "path": [],
+   "flow_direction": "inferred",
+   "confidence": 0.8,
+   "service": "CTW"
+  },
+  {
+   "id": "L3",
+   "from": "B-PIT",
+   "to": "PU-14",
+   "path": [],
+   "flow_direction": "inferred",
+   "confidence": 0.8,
+   "service": "CTW"
+  },
+  {
+   "id": "L4",
+   "from": "B-PIT",
+   "to": "PU-15",
+   "path": [],
+   "flow_direction": "inferred",
+   "confidence": 0.8,
+   "service": "CTW"
+  },
+  {
+   "id": "L5",
+   "from": "PU-15",
+   "to": "OPC-CTW3",
+   "path": [
+    "RD-PU-15",
+    "RD-PU15-H"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "6\"-CTW-007 / 8\"-CTW-007 / 14\" upper header / 14\"-CTW-003",
+   "size": "14\"",
+   "service": "CTW",
+   "notes": "Upper 14\" header; 8\" tap labels on the drawing are inconsistent with the pump riser labels"
+  },
+  {
+   "id": "L6",
+   "from": "PU-2",
+   "to": {
+    "line": "L5",
+    "after": "RD-PU15-H"
+   },
+   "path": [
+    "RD-PU-2",
+    "RD-PU2-H"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "6\"-CTW-008 / 8\"-CTW-009",
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L7",
+   "from": "PU-14",
+   "to": "OPC-CTW4",
+   "path": [
+    "RD-PU-14",
+    "RD-PU14-H"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "6\"-CTW-009 / 8\"-CTW-008 / 14\" lower header / 14\"-CTW-004",
+   "size": "14\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L8",
+   "from": "PU-1",
+   "to": {
+    "line": "L7",
+    "after": "RD-PU14-H"
+   },
+   "path": [
+    "RD-PU-1",
+    "RD-PU1-H"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "6\"-CTW-007 / 8\"-CTW-010",
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L9",
+   "from": {
+    "line": "L5",
+    "after": "RD-PU15-H"
+   },
+   "to": "CAP-UH1",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L10",
+   "from": {
+    "line": "L5",
+    "after": "RD-PU15-H"
+   },
+   "to": "CAP-UH2",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L11",
+   "from": {
+    "line": "L7",
+    "after": "RD-PU14-H"
+   },
+   "to": "CAP-LH1",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L12",
+   "from": {
+    "line": "L7"
+   },
+   "to": "CAP-LH2",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "size": "8\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L13",
+   "from": {
+    "line": "L5",
+    "after": "RD-PU15-H"
+   },
+   "to": "B-PIT-RET",
+   "path": [
+    "GV-SR3",
+    "SRV-3"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "2\"-CTW-005",
+   "size": "2\"",
+   "service": "CTW",
+   "notes": "Surge anticipating relief from the 14\"-CTW-003 main back to the pit (detail 4)"
+  },
+  {
+   "id": "L14",
+   "from": {
+    "line": "L7",
+    "after": "RD-PU14-H"
+   },
+   "to": "B-PIT-RET",
+   "path": [
+    "GV-SR4",
+    "SRV-4"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "2\"-CTW-006",
+   "size": "2\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L15",
+   "from": "RWP",
+   "to": "PU-3",
+   "path": [
+    "FV-3"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-001",
+   "size": "4\"",
+   "service": "RW"
+  },
+  {
+   "id": "L16",
+   "from": "RWP",
+   "to": "PU-4",
+   "path": [
+    "FV-4"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-002",
+   "size": "4\"",
+   "service": "RW"
+  },
+  {
+   "id": "L17",
+   "from": "PU-3",
+   "to": "OPC-RW",
+   "path": [
+    "CV-PU3"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-004 / 4\"-RW-006",
+   "size": "4\"",
+   "service": "RW"
+  },
+  {
+   "id": "L18",
+   "from": "PU-4",
+   "to": {
+    "line": "L17",
+    "after": "CV-PU3"
+   },
+   "path": [
+    "CV-PU4",
+    "GV-RW5"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-005",
+   "size": "4\"",
+   "service": "RW"
+  },
+  {
+   "id": "L19",
+   "from": "MPS",
+   "to": {
+    "line": "L18",
+    "after": "CV-PU4"
+   },
+   "path": [],
+   "flow_direction": "inferred",
+   "confidence": 0.75,
+   "line_number": "4\"-RW-003",
+   "size": "4\"",
+   "service": "RW",
+   "notes": "Tie-in for vendor mobile pump station skid"
+  },
+  {
+   "id": "L20",
+   "from": "OPC-TW2",
+   "to": "MILLPOND",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-002",
+   "size": "14\"",
+   "service": "TW"
+  },
+  {
+   "id": "L21",
+   "from": "OPC-TW1",
+   "to": "MILLPOND",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-001",
+   "size": "14\"",
+   "service": "TW"
+  },
+  {
+   "id": "L22",
+   "from": "MILLPOND",
+   "to": "B-RLAKE",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-003",
+   "size": "14\"",
+   "service": "TW",
+   "notes": "Gravity discharge"
+  },
+  {
+   "id": "L23",
+   "from": "MILLPOND",
+   "to": "B-RLAKE",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-004",
+   "size": "14\"",
+   "service": "TW",
+   "notes": "Gravity discharge"
+  },
+  {
+   "id": "L24",
+   "from": {
+    "line": "L22"
+   },
+   "to": "B-BLAKE",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "14\"",
+   "service": "TW",
+   "notes": "Dashed grey: future discharge to Brehaut Lake",
+   "status": "future"
+  },
+  {
+   "id": "L25",
+   "from": {
+    "line": "L23"
+   },
+   "to": "B-BLAKE",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "14\"",
+   "service": "TW",
+   "notes": "Dashed grey: future discharge to Brehaut Lake",
+   "status": "future"
+  }
+ ],
+ "signals": [
+  {
+   "from": "HS-1B",
+   "to": "XC-1B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SK-1",
+   "to": "XC-1B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "XC-1B",
+   "to": "XC-1A",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "communication line between panels"
+  },
+  {
+   "from": "XC-1A",
+   "to": "SC-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "via interconnect"
+  },
+  {
+   "from": "HS-1A",
+   "to": "SC-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SC-1",
+   "to": "PU-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "VFD speed / start-stop"
+  },
+  {
+   "from": "SC-1",
+   "to": "YSX-1A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "SC-1",
+   "to": "YSX-1B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "YSX-1A",
+   "to": "XC-1A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.7
+  },
+  {
+   "from": "YSX-1B",
+   "to": "XC-1A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.7
+  },
+  {
+   "from": "XC-1B",
+   "to": "YI-1B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "XC-1B",
+   "to": "YAX-1A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "HS-2B",
+   "to": "XC-2B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SK-2",
+   "to": "XC-2B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "XC-2B",
+   "to": "XC-2A",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "communication line between panels"
+  },
+  {
+   "from": "XC-2A",
+   "to": "SC-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "via interconnect"
+  },
+  {
+   "from": "HS-2A",
+   "to": "SC-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SC-2",
+   "to": "PU-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "VFD speed / start-stop"
+  },
+  {
+   "from": "SC-2",
+   "to": "YSX-2A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "SC-2",
+   "to": "YSX-2B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "YSX-2A",
+   "to": "XC-2A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.7
+  },
+  {
+   "from": "YSX-2B",
+   "to": "XC-2A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.7
+  },
+  {
+   "from": "XC-2B",
+   "to": "YI-2B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "XC-2B",
+   "to": "YAX-2A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "HS-14B",
+   "to": "XC-14B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SK-14",
+   "to": "XC-14B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "XC-14B",
+   "to": "XC-14A",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "communication line between panels"
+  },
+  {
+   "from": "XC-14A",
+   "to": "SC-14",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "via interconnect"
+  },
+  {
+   "from": "HS-14A",
+   "to": "SC-14",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SC-14",
+   "to": "PU-14",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "VFD speed / start-stop"
+  },
+  {
+   "from": "SC-14",
+   "to": "YSX-14A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "SC-14",
+   "to": "YSX-14B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "YSX-14A",
+   "to": "XC-14A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.7
+  },
+  {
+   "from": "YSX-14B",
+   "to": "XC-14A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.7
+  },
+  {
+   "from": "XC-14B",
+   "to": "YI-14B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "XC-14B",
+   "to": "YAX-14A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "HS-15B",
+   "to": "XC-15B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SK-15",
+   "to": "XC-15B",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "XC-15B",
+   "to": "XC-15A",
+   "type": "software",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "communication line between panels"
+  },
+  {
+   "from": "XC-15A",
+   "to": "SC-15",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "via interconnect"
+  },
+  {
+   "from": "HS-15A",
+   "to": "SC-15",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "SC-15",
+   "to": "PU-15",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85,
+   "notes": "VFD speed / start-stop"
+  },
+  {
+   "from": "SC-15",
+   "to": "YSX-15A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "SC-15",
+   "to": "YSX-15B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "YSX-15A",
+   "to": "XC-15A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.7
+  },
+  {
+   "from": "YSX-15B",
+   "to": "XC-15A",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.7
+  },
+  {
+   "from": "XC-15B",
+   "to": "YI-15B",
+   "type": "electrical",
+   "purpose": "status",
+   "confidence": 0.75
+  },
+  {
+   "from": "XC-15B",
+   "to": "YAX-15A",
+   "type": "electrical",
+   "purpose": "alarm",
+   "confidence": 0.75
+  },
+  {
+   "from": "HS-P3",
+   "to": "PU-3",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-P4",
+   "to": "PU-4",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  }
+ ],
+ "off_page_connectors": [
+  {
+   "id": "OPC-TW2",
+   "direction": "in",
+   "name": "TREATED WATER M701",
+   "other_drawing": "M701",
+   "line_number": "14\"-TW-002",
+   "bbox": [
+    0.06,
+    0.37,
+    0.12,
+    0.39
+   ]
+  },
+  {
+   "id": "OPC-TW1",
+   "direction": "in",
+   "name": "TREATED WATER M701",
+   "other_drawing": "M701",
+   "line_number": "14\"-TW-001",
+   "bbox": [
+    0.06,
+    0.41,
+    0.12,
+    0.43
+   ]
+  },
+  {
+   "id": "OPC-CTW4",
+   "direction": "out",
+   "name": "CONTAMINATED WATER M701",
+   "other_drawing": "M701",
+   "line_number": "14\"-CTW-004",
+   "bbox": [
+    0.06,
+    0.45,
+    0.12,
+    0.47
+   ]
+  },
+  {
+   "id": "OPC-CTW3",
+   "direction": "out",
+   "name": "CONTAMINATED WATER M701",
+   "other_drawing": "M701",
+   "line_number": "14\"-CTW-003",
+   "bbox": [
+    0.06,
+    0.49,
+    0.12,
+    0.51
+   ]
+  },
+  {
+   "id": "OPC-RW",
+   "direction": "out",
+   "name": "RAW WATER M701",
+   "other_drawing": "M701",
+   "line_number": "4\"-RW-006",
+   "bbox": [
+    0.71,
+    0.28,
+    0.76,
+    0.31
+   ]
+  }
+ ],
+ "boundaries": [
+  {
+   "id": "B-PIT",
+   "name": "RUTTAN OPEN PIT",
+   "direction": "source",
+   "bbox": [
+    0.45,
+    0.55,
+    0.78,
+    0.75
+   ]
+  },
+  {
+   "id": "B-PIT-RET",
+   "name": "TO RUTTAN OPEN PIT (surge relief discharge)",
+   "direction": "sink",
+   "bbox": [
+    0.27,
+    0.95,
+    0.33,
+    0.97
+   ]
+  },
+  {
+   "id": "B-RLAKE",
+   "name": "RUTTAN LAKE",
+   "direction": "sink",
+   "bbox": [
+    0.15,
+    0.16,
+    0.28,
+    0.22
+   ]
+  },
+  {
+   "id": "B-BLAKE",
+   "name": "BREHAUT LAKE (FUTURE)",
+   "direction": "sink",
+   "status": "future",
+   "bbox": [
+    0.18,
+    0.3,
+    0.26,
+    0.37
+   ]
+  }
+ ],
+ "tiles_reviewed": [
+  "r1c1",
+  "r1c2",
+  "r1c3",
+  "r1c4",
+  "r2c1",
+  "r2c2",
+  "r2c3",
+  "r2c4",
+  "r3c1",
+  "r3c2",
+  "r3c3",
+  "r3c4"
+ ],
+ "unreadable": []
+}

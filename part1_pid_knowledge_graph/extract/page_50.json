@@ -1,0 +1,2177 @@
+{
+ "schema_version": "1.0",
+ "page": 50,
+ "sheet": {
+  "drawing_number": "M701",
+  "title": "P&ID WATER TREATMENT PLANT",
+  "revision": "0",
+  "drawing_type": "pid",
+  "issue_status": "as-built (issued as-built 23/10/26; field observations 2023/07/11)",
+  "legend_notes": [
+   "Drawing 21-1357-001 M701, Contract C-700, Ruttan Mine Site Remediation; original project 10-1357-02",
+   "Line numbering size-system-sequence: RW raw water, L lime, CTW contaminated water, LS lime slurry, TW treated water",
+   "AS-BUILT revisions based on field observations by KGS Group 2023/07/11; design of these changes not verified by KGS",
+   "Legend shows AIT (pH transmitter), SC/SK speed control, FS flow switch, XC control panel; none of these are drawn on M701",
+   "Material breaks HDPE / carbon steel / stainless steel and building interior/exterior marks shown; not modelled as items"
+  ]
+ },
+ "equipment": [
+  {
+   "id": "RX1",
+   "kind": "reactor",
+   "confidence": 0.9,
+   "name": "REACTOR 1",
+   "bbox": [
+    0.14,
+    0.54,
+    0.3,
+    0.61
+   ],
+   "attributes": {
+    "volume": "20,000 USGAL",
+    "operating_level": "EL. 302.55m"
+   },
+   "notes": "Untagged on as-built M701 (shown as TK-3 on draft M772)"
+  },
+  {
+   "id": "RX2",
+   "kind": "reactor",
+   "confidence": 0.9,
+   "name": "REACTOR 2",
+   "bbox": [
+    0.14,
+    0.28,
+    0.3,
+    0.36
+   ],
+   "attributes": {
+    "volume": "20,000 USGAL",
+    "operating_level": "EL. 302.55m"
+   },
+   "notes": "Untagged on as-built M701 (shown as TK-4 on draft M772)"
+  },
+  {
+   "id": "R1-1",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R1-1",
+   "name": "REACTOR 1 AGITATOR 1",
+   "bbox": [
+    0.19499999999999998,
+    0.52,
+    0.215,
+    0.56
+   ],
+   "part_of": "RX1"
+  },
+  {
+   "id": "R1-2",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R1-2",
+   "name": "REACTOR 1 AGITATOR 2",
+   "bbox": [
+    0.22499999999999998,
+    0.52,
+    0.245,
+    0.56
+   ],
+   "part_of": "RX1"
+  },
+  {
+   "id": "R1-3",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R1-3",
+   "name": "REACTOR 1 AGITATOR 3",
+   "bbox": [
+    0.255,
+    0.52,
+    0.275,
+    0.56
+   ],
+   "part_of": "RX1"
+  },
+  {
+   "id": "R1-4",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R1-4",
+   "name": "REACTOR 1 AGITATOR 4",
+   "bbox": [
+    0.285,
+    0.52,
+    0.305,
+    0.56
+   ],
+   "part_of": "RX1"
+  },
+  {
+   "id": "R2-1",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R2-1",
+   "name": "REACTOR 2 AGITATOR 1",
+   "bbox": [
+    0.19499999999999998,
+    0.25,
+    0.215,
+    0.29
+   ],
+   "part_of": "RX2"
+  },
+  {
+   "id": "R2-2",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R2-2",
+   "name": "REACTOR 2 AGITATOR 2",
+   "bbox": [
+    0.22499999999999998,
+    0.25,
+    0.245,
+    0.29
+   ],
+   "part_of": "RX2"
+  },
+  {
+   "id": "R2-3",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R2-3",
+   "name": "REACTOR 2 AGITATOR 3",
+   "bbox": [
+    0.255,
+    0.25,
+    0.275,
+    0.29
+   ],
+   "part_of": "RX2"
+  },
+  {
+   "id": "R2-4",
+   "kind": "agitator",
+   "confidence": 0.9,
+   "tag": "R2-4",
+   "name": "REACTOR 2 AGITATOR 4",
+   "bbox": [
+    0.285,
+    0.25,
+    0.305,
+    0.29
+   ],
+   "part_of": "RX2"
+  },
+  {
+   "id": "TK1",
+   "kind": "agitated_tank",
+   "confidence": 0.9,
+   "name": "STORAGE 1",
+   "bbox": [
+    0.45,
+    0.12,
+    0.49,
+    0.21
+   ],
+   "attributes": {
+    "volume": "25,000 USGAL",
+    "service": "lime slurry storage"
+   },
+   "notes": "Untagged on as-built M701 (TK-1 on draft M772 / GA M710)"
+  },
+  {
+   "id": "TK2",
+   "kind": "agitated_tank",
+   "confidence": 0.9,
+   "name": "STORAGE 2",
+   "bbox": [
+    0.51,
+    0.56,
+    0.55,
+    0.65
+   ],
+   "attributes": {
+    "volume": "25,000 USGAL",
+    "service": "lime slurry storage"
+   },
+   "notes": "Untagged on as-built M701 (TK-2 on draft M772 / GA M710)"
+  },
+  {
+   "id": "AG-1",
+   "kind": "agitator",
+   "confidence": 0.95,
+   "tag": "AG-1",
+   "name": "AGITATOR AG-1",
+   "bbox": [
+    0.47,
+    0.05,
+    0.49,
+    0.11
+   ],
+   "part_of": "TK1"
+  },
+  {
+   "id": "AG-2",
+   "kind": "agitator",
+   "confidence": 0.95,
+   "tag": "AG-2",
+   "name": "AGITATOR AG-2",
+   "bbox": [
+    0.54,
+    0.5,
+    0.56,
+    0.55
+   ],
+   "part_of": "TK2"
+  },
+  {
+   "id": "IP1",
+   "kind": "positive_displacement_pump",
+   "confidence": 0.9,
+   "name": "INJECTION PUMP 1",
+   "bbox": [
+    0.34,
+    0.6,
+    0.39,
+    0.64
+   ],
+   "attributes": {
+    "type": "progressive cavity pump",
+    "service": "lime slurry to Reactor 1"
+   }
+  },
+  {
+   "id": "IP2",
+   "kind": "positive_displacement_pump",
+   "confidence": 0.9,
+   "name": "INJECTION PUMP 2",
+   "bbox": [
+    0.34,
+    0.35,
+    0.39,
+    0.39
+   ],
+   "attributes": {
+    "type": "progressive cavity pump",
+    "service": "lime slurry to Reactor 2"
+   }
+  },
+  {
+   "id": "S-1",
+   "kind": "mixer",
+   "confidence": 0.9,
+   "tag": "S-1",
+   "name": "PORTABLE SLAKER S-1",
+   "bbox": [
+    0.55,
+    0.36,
+    0.7,
+    0.42
+   ],
+   "attributes": {
+    "volume": "23,200 USGAL",
+    "type": "trailer-mounted lime slaker with paddle shaft"
+   }
+  },
+  {
+   "id": "SILO",
+   "kind": "silo",
+   "confidence": 0.9,
+   "name": "SILO (lime)",
+   "bbox": [
+    0.55,
+    0.22,
+    0.58,
+    0.3
+   ]
+  },
+  {
+   "id": "VBD",
+   "kind": "feeder",
+   "confidence": 0.9,
+   "name": "VIBRATORY BIN DISCHARGER",
+   "bbox": [
+    0.57,
+    0.25,
+    0.59,
+    0.28
+   ],
+   "part_of": "SILO"
+  },
+  {
+   "id": "SCREW",
+   "kind": "conveyor",
+   "confidence": 0.8,
+   "name": "SCREW CONVEYOR (silo to slaker)",
+   "bbox": [
+    0.56,
+    0.28,
+    0.61,
+    0.31
+   ],
+   "notes": "Screw conveyor drawn below the silo discharge; name inferred from the symbol"
+  },
+  {
+   "id": "STP",
+   "kind": "positive_displacement_pump",
+   "confidence": 0.9,
+   "name": "SLAKER TRANSFER PUMP",
+   "bbox": [
+    0.58,
+    0.49,
+    0.64,
+    0.53
+   ],
+   "attributes": {
+    "type": "progressive cavity pump"
+   }
+  },
+  {
+   "id": "PU-9",
+   "kind": "positive_displacement_pump",
+   "confidence": 0.95,
+   "tag": "PU-9",
+   "name": "PU-9 STORAGE TRANSFER PUMP",
+   "bbox": [
+    0.62,
+    0.6,
+    0.67,
+    0.65
+   ],
+   "attributes": {
+    "type": "progressive cavity pump"
+   }
+  },
+  {
+   "id": "ANNEX-TK",
+   "kind": "tank",
+   "confidence": 0.9,
+   "name": "ANNEX TANK",
+   "bbox": [
+    0.81,
+    0.7,
+    0.84,
+    0.76
+   ]
+  },
+  {
+   "id": "ANNEX-UNIT",
+   "kind": "other",
+   "confidence": 0.55,
+   "name": "Annex in-line unit (horizontal vessel with motor, HS-A5)",
+   "bbox": [
+    0.75,
+    0.7,
+    0.78,
+    0.73
+   ],
+   "notes": "Horizontal cylinder with motor on top, started by HS-A5; likely booster pump or heater, not labelled"
+  },
+  {
+   "id": "EXP-TK",
+   "kind": "vessel",
+   "confidence": 0.9,
+   "name": "EXPANSION TANK",
+   "bbox": [
+    0.68,
+    0.79,
+    0.7,
+    0.86
+   ]
+  }
+ ],
+ "components": [
+  {
+   "id": "RD-CTW3",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x10\"",
+   "bbox": [
+    0.44,
+    0.78,
+    0.46,
+    0.8
+   ]
+  },
+  {
+   "id": "RD-CTW4",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "14\"x10\"",
+   "bbox": [
+    0.48,
+    0.78,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "id": "RD-IP1",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "4\"x5\"",
+   "bbox": [
+    0.37,
+    0.56,
+    0.39,
+    0.58
+   ]
+  },
+  {
+   "id": "STR-IP1",
+   "kind": "strainer",
+   "confidence": 0.6,
+   "size": "4\"",
+   "bbox": [
+    0.3,
+    0.55,
+    0.31,
+    0.57
+   ],
+   "notes": "Box symbol with dot on 4\"-LS-011 near Reactor 1; read as in-line strainer/flush fitting"
+  },
+  {
+   "id": "CV-IP1",
+   "kind": "check_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.32,
+    0.55,
+    0.33,
+    0.57
+   ]
+  },
+  {
+   "id": "V-IP1S",
+   "kind": "check_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.4,
+    0.62,
+    0.41,
+    0.64
+   ],
+   "notes": "4\" valve on suction of Injection Pump 1"
+  },
+  {
+   "id": "RD-IP2",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "4\"x5\"",
+   "bbox": [
+    0.37,
+    0.31,
+    0.39,
+    0.33
+   ]
+  },
+  {
+   "id": "SP-IP2-1",
+   "kind": "sample_point",
+   "confidence": 0.7,
+   "size": "4\"x3\"",
+   "bbox": [
+    0.29,
+    0.26,
+    0.31,
+    0.28
+   ],
+   "notes": "4\"x3\" angled port on 4\"-LS-012 (flush/sample connection)"
+  },
+  {
+   "id": "SP-IP2-2",
+   "kind": "sample_point",
+   "confidence": 0.7,
+   "size": "4\"x3\"",
+   "bbox": [
+    0.33,
+    0.26,
+    0.35000000000000003,
+    0.28
+   ],
+   "notes": "4\"x3\" angled port on 4\"-LS-012 (flush/sample connection)"
+  },
+  {
+   "id": "SP-IP2-3",
+   "kind": "sample_point",
+   "confidence": 0.7,
+   "size": "4\"x3\"",
+   "bbox": [
+    0.37,
+    0.26,
+    0.39,
+    0.28
+   ],
+   "notes": "4\"x3\" angled port on 4\"-LS-012 (flush/sample connection)"
+  },
+  {
+   "id": "V-IP2S",
+   "kind": "check_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.4,
+    0.37,
+    0.41,
+    0.39
+   ],
+   "notes": "4\" valve on suction of Injection Pump 2"
+  },
+  {
+   "id": "V-TK1B",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.46,
+    0.22,
+    0.47,
+    0.24
+   ]
+  },
+  {
+   "id": "V-TK2B",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.52,
+    0.66,
+    0.53,
+    0.68
+   ]
+  },
+  {
+   "id": "V-TK1R",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.5,
+    0.16,
+    0.51,
+    0.18
+   ]
+  },
+  {
+   "id": "BL-TK1",
+   "kind": "blind",
+   "confidence": 0.8,
+   "size": "4\"",
+   "bbox": [
+    0.5,
+    0.19,
+    0.52,
+    0.21
+   ],
+   "notes": "4\" valve + NO BLIND (spare nozzle)"
+  },
+  {
+   "id": "BL-TK2",
+   "kind": "blind",
+   "confidence": 0.8,
+   "size": "4\"",
+   "bbox": [
+    0.55,
+    0.62,
+    0.57,
+    0.64
+   ],
+   "notes": "4\" valve + NO BLIND (spare nozzle)"
+  },
+  {
+   "id": "DR-TK1L",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "2\"",
+   "bbox": [
+    0.44,
+    0.14,
+    0.45,
+    0.17
+   ]
+  },
+  {
+   "id": "DR-TK2L",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "2\"",
+   "bbox": [
+    0.5,
+    0.58,
+    0.51,
+    0.61
+   ]
+  },
+  {
+   "id": "DR-TK1R",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "2\"",
+   "bbox": [
+    0.51,
+    0.15,
+    0.52,
+    0.18
+   ]
+  },
+  {
+   "id": "V-S1OUT",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.71,
+    0.39,
+    0.72,
+    0.41
+   ]
+  },
+  {
+   "id": "RD-S1OUT",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "8\"x4\"",
+   "bbox": [
+    0.67,
+    0.39,
+    0.69,
+    0.41
+   ]
+  },
+  {
+   "id": "RD-STPS",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "5\"x4\"",
+   "bbox": [
+    0.63,
+    0.5,
+    0.64,
+    0.52
+   ]
+  },
+  {
+   "id": "RD-STPD",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "4\"x6\"",
+   "bbox": [
+    0.57,
+    0.46,
+    0.58,
+    0.48
+   ]
+  },
+  {
+   "id": "DR-STP",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.6,
+    0.47,
+    0.61,
+    0.49
+   ]
+  },
+  {
+   "id": "V-LS005",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.56,
+    0.45,
+    0.57,
+    0.47
+   ]
+  },
+  {
+   "id": "CV-LS005",
+   "kind": "check_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.56,
+    0.43,
+    0.57,
+    0.45
+   ]
+  },
+  {
+   "id": "V-LS006",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.56,
+    0.48,
+    0.57,
+    0.5
+   ]
+  },
+  {
+   "id": "CV-LS006",
+   "kind": "check_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.56,
+    0.5,
+    0.57,
+    0.52
+   ]
+  },
+  {
+   "id": "V-RWS1",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "4\"",
+   "bbox": [
+    0.63,
+    0.43,
+    0.64,
+    0.45
+   ]
+  },
+  {
+   "id": "RD-RW7",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "2\"x4\"",
+   "bbox": [
+    0.78,
+    0.43,
+    0.79,
+    0.45
+   ]
+  },
+  {
+   "id": "BV-RW7A",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "2\"",
+   "bbox": [
+    0.75,
+    0.43,
+    0.76,
+    0.45
+   ]
+  },
+  {
+   "id": "HOSE-RW7",
+   "kind": "flexible_hose",
+   "confidence": 0.8,
+   "size": "2\"",
+   "bbox": [
+    0.73,
+    0.43,
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "id": "BV-RW7B",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "2\"",
+   "bbox": [
+    0.72,
+    0.43,
+    0.73,
+    0.45
+   ]
+  },
+  {
+   "id": "RD-PU9S",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "6\"x4\"",
+   "bbox": [
+    0.68,
+    0.61,
+    0.69,
+    0.63
+   ]
+  },
+  {
+   "id": "RD-PU9D",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "5\"x4\"",
+   "bbox": [
+    0.64,
+    0.58,
+    0.65,
+    0.6
+   ]
+  },
+  {
+   "id": "V-PU9D",
+   "kind": "check_valve",
+   "confidence": 0.7,
+   "size": "4\"",
+   "bbox": [
+    0.64,
+    0.56,
+    0.65,
+    0.58
+   ]
+  },
+  {
+   "id": "CAP-LS008",
+   "kind": "blind",
+   "confidence": 0.7,
+   "size": "4\"",
+   "bbox": [
+    0.58,
+    0.55,
+    0.59,
+    0.57
+   ],
+   "notes": "4\" capped branch on 4\"-LS-008"
+  },
+  {
+   "id": "HOSE-L1",
+   "kind": "flexible_hose",
+   "confidence": 0.85,
+   "size": "4\"",
+   "bbox": [
+    0.64,
+    0.08,
+    0.65,
+    0.11
+   ],
+   "notes": "truck fill hose"
+  },
+  {
+   "id": "DR-L1",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.65,
+    0.22,
+    0.66,
+    0.23
+   ]
+  },
+  {
+   "id": "RD-SCREW",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "5\"x4\"",
+   "bbox": [
+    0.6,
+    0.32,
+    0.61,
+    0.34
+   ]
+  },
+  {
+   "id": "BV-RW6",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "2\"",
+   "bbox": [
+    0.81,
+    0.37,
+    0.82,
+    0.39
+   ],
+   "notes": "2\" ball valve with cap (hose connection)"
+  },
+  {
+   "id": "V-RW6",
+   "kind": "check_valve",
+   "confidence": 0.7,
+   "size": "4\"",
+   "bbox": [
+    0.8,
+    0.4,
+    0.81,
+    0.42
+   ]
+  },
+  {
+   "id": "STR-RW6",
+   "kind": "strainer",
+   "confidence": 0.85,
+   "size": "4\"",
+   "bbox": [
+    0.8,
+    0.42,
+    0.81,
+    0.44
+   ]
+  },
+  {
+   "id": "DR-RW6",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.8,
+    0.45,
+    0.81,
+    0.47
+   ]
+  },
+  {
+   "id": "BL-RW",
+   "kind": "blind",
+   "confidence": 0.7,
+   "size": "4\"",
+   "bbox": [
+    0.74,
+    0.5,
+    0.76,
+    0.52
+   ],
+   "notes": "4\" valve + NO BLIND (spare branch)"
+  },
+  {
+   "id": "RD-RWEND",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "4\"x2\"",
+   "bbox": [
+    0.8,
+    0.58,
+    0.81,
+    0.6
+   ]
+  },
+  {
+   "id": "DR-RWEND",
+   "kind": "drain",
+   "confidence": 0.75,
+   "size": "2\"",
+   "bbox": [
+    0.8,
+    0.6,
+    0.81,
+    0.64
+   ],
+   "notes": "2\" ball valve with cap at end of header"
+  },
+  {
+   "id": "BV-RW8",
+   "kind": "ball_valve",
+   "confidence": 0.75,
+   "size": "2\"",
+   "bbox": [
+    0.82,
+    0.62,
+    0.83,
+    0.64
+   ]
+  },
+  {
+   "id": "HOSE-RW8",
+   "kind": "flexible_hose",
+   "confidence": 0.8,
+   "size": "2\"",
+   "bbox": [
+    0.82,
+    0.64,
+    0.83,
+    0.69
+   ]
+  },
+  {
+   "id": "RD-AN1",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "2\"x1 1/4\"",
+   "bbox": [
+    0.79,
+    0.71,
+    0.8,
+    0.73
+   ]
+  },
+  {
+   "id": "RV-AN",
+   "kind": "relief_valve",
+   "confidence": 0.6,
+   "size": "1/2\"",
+   "bbox": [
+    0.73,
+    0.7,
+    0.74,
+    0.72
+   ],
+   "notes": "1/2\" angle valve on annex line; read as relief"
+  },
+  {
+   "id": "RD-AN2",
+   "kind": "reducer",
+   "confidence": 0.85,
+   "size": "1 1/4\"x3/4\"",
+   "bbox": [
+    0.71,
+    0.71,
+    0.72,
+    0.73
+   ]
+  },
+  {
+   "id": "PRV-AN",
+   "kind": "pressure_regulator",
+   "confidence": 0.6,
+   "size": "1/2\"",
+   "bbox": [
+    0.68,
+    0.71,
+    0.69,
+    0.74
+   ]
+  },
+  {
+   "id": "V-AN",
+   "kind": "gate_valve",
+   "confidence": 0.8,
+   "size": "3/4\"",
+   "bbox": [
+    0.66,
+    0.71,
+    0.67,
+    0.73
+   ]
+  },
+  {
+   "id": "DR-EXP",
+   "kind": "drain",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.69,
+    0.73,
+    0.7,
+    0.75
+   ]
+  },
+  {
+   "id": "V-EXP",
+   "kind": "gate_valve",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.69,
+    0.75,
+    0.7,
+    0.77
+   ]
+  },
+  {
+   "id": "HOSE-EXP",
+   "kind": "flexible_hose",
+   "confidence": 0.8,
+   "size": "1/2\"",
+   "bbox": [
+    0.69,
+    0.77,
+    0.7,
+    0.8
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "id": "AE-12",
+   "tag": "AE-12",
+   "location": "field",
+   "bbox": [
+    0.18,
+    0.53,
+    0.19,
+    0.57
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "RX1"
+   },
+   "name": "pH probe w/ temperature sensor"
+  },
+  {
+   "id": "AE-22",
+   "tag": "AE-22",
+   "location": "field",
+   "bbox": [
+    0.18,
+    0.29,
+    0.19,
+    0.33
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "RX2"
+   },
+   "name": "pH probe w/ temperature sensor"
+  },
+  {
+   "id": "LT-1",
+   "tag": "LT-1",
+   "location": "field",
+   "bbox": [
+    0.45,
+    0.1,
+    0.47,
+    0.13
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "TK1"
+   },
+   "name": "guided wave radar level transmitter"
+  },
+  {
+   "id": "LT-2",
+   "tag": "LT-2",
+   "location": "field",
+   "bbox": [
+    0.51,
+    0.53,
+    0.53,
+    0.56
+   ],
+   "confidence": 0.95,
+   "measures": {
+    "item": "TK2"
+   },
+   "name": "guided wave radar level transmitter"
+  },
+  {
+   "id": "FE-1",
+   "tag": "FE-1",
+   "location": "field",
+   "bbox": [
+    0.43,
+    0.66,
+    0.46,
+    0.71
+   ],
+   "confidence": 0.95,
+   "name": "magnetic flow meter tube"
+  },
+  {
+   "id": "FE-2",
+   "tag": "FE-2",
+   "location": "field",
+   "bbox": [
+    0.46,
+    0.69,
+    0.48,
+    0.73
+   ],
+   "confidence": 0.95,
+   "name": "magnetic flow meter tube"
+  },
+  {
+   "id": "FIT-1",
+   "tag": "FIT-1",
+   "location": "field",
+   "bbox": [
+    0.44,
+    0.61,
+    0.46,
+    0.65
+   ],
+   "confidence": 0.95,
+   "name": "flow indicating transmitter"
+  },
+  {
+   "id": "FIT-2",
+   "tag": "FIT-2",
+   "location": "field",
+   "bbox": [
+    0.46,
+    0.74,
+    0.48,
+    0.78
+   ],
+   "confidence": 0.95,
+   "name": "flow indicating transmitter"
+  },
+  {
+   "id": "HS-R11",
+   "tag": "HS-R11",
+   "location": "field",
+   "bbox": [
+    0.19299999999999998,
+    0.47,
+    0.217,
+    0.51
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R12",
+   "tag": "HS-R12",
+   "location": "field",
+   "bbox": [
+    0.22299999999999998,
+    0.47,
+    0.247,
+    0.51
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R13",
+   "tag": "HS-R13",
+   "location": "field",
+   "bbox": [
+    0.253,
+    0.47,
+    0.277,
+    0.51
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R14",
+   "tag": "HS-R14",
+   "location": "field",
+   "bbox": [
+    0.283,
+    0.47,
+    0.307,
+    0.51
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R21",
+   "tag": "HS-R21",
+   "location": "field",
+   "bbox": [
+    0.19299999999999998,
+    0.2,
+    0.217,
+    0.24
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R22",
+   "tag": "HS-R22",
+   "location": "field",
+   "bbox": [
+    0.22299999999999998,
+    0.2,
+    0.247,
+    0.24
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R23",
+   "tag": "HS-R23",
+   "location": "field",
+   "bbox": [
+    0.253,
+    0.2,
+    0.277,
+    0.24
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-R24",
+   "tag": "HS-R24",
+   "location": "field",
+   "bbox": [
+    0.283,
+    0.2,
+    0.307,
+    0.24
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-A1",
+   "tag": "HS-A1",
+   "location": "field",
+   "bbox": [
+    0.47,
+    0.04,
+    0.49,
+    0.07
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-A2",
+   "tag": "HS-A2",
+   "location": "field",
+   "bbox": [
+    0.54,
+    0.47,
+    0.56,
+    0.5
+   ],
+   "confidence": 0.95,
+   "name": "hand switch start/stop"
+  },
+  {
+   "id": "HS-S1",
+   "tag": "HS-S1",
+   "location": "field",
+   "bbox": [
+    0.33,
+    0.58,
+    0.35,
+    0.61
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (injection pump 1)"
+  },
+  {
+   "id": "HS-S2a",
+   "tag": "HS-S2",
+   "location": "field",
+   "bbox": [
+    0.33,
+    0.33,
+    0.35,
+    0.36
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (injection pump 2)",
+   "notes": "Tag HS-S2 is printed twice on M701: here at Injection Pump 2 and at the Slaker Transfer Pump"
+  },
+  {
+   "id": "HS-S2b",
+   "tag": "HS-S2",
+   "location": "field",
+   "bbox": [
+    0.56,
+    0.47,
+    0.58,
+    0.5
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (slaker transfer pump)",
+   "notes": "Duplicate printed tag HS-S2 (see Injection Pump 2)"
+  },
+  {
+   "id": "HS-5",
+   "tag": "HS-5",
+   "location": "field",
+   "bbox": [
+    0.55,
+    0.42,
+    0.57,
+    0.45
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (slaker S-1 drive)"
+  },
+  {
+   "id": "HS-9",
+   "tag": "HS-9",
+   "location": "field",
+   "bbox": [
+    0.6,
+    0.61,
+    0.62,
+    0.64
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (PU-9)"
+  },
+  {
+   "id": "HS-V1",
+   "tag": "HS-V1",
+   "location": "field",
+   "bbox": [
+    0.58,
+    0.26,
+    0.6,
+    0.29
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (vibratory bin discharger)"
+  },
+  {
+   "id": "HS-C1",
+   "tag": "HS-C1",
+   "location": "field",
+   "bbox": [
+    0.61,
+    0.29,
+    0.63,
+    0.32
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (screw conveyor)"
+  },
+  {
+   "id": "HS-A5",
+   "tag": "HS-A5",
+   "location": "field",
+   "bbox": [
+    0.77,
+    0.67,
+    0.79,
+    0.7
+   ],
+   "confidence": 0.95,
+   "name": "hand switch (annex unit)"
+  },
+  {
+   "id": "PI-A1",
+   "tag": "PI-A1",
+   "location": "field",
+   "bbox": [
+    0.7,
+    0.7,
+    0.72,
+    0.73
+   ],
+   "confidence": 0.9,
+   "measures": {
+    "line": "L25",
+    "after": "RD-AN2"
+   },
+   "name": "pressure indicator"
+  },
+  {
+   "id": "PI-A2",
+   "tag": "PI-A2",
+   "location": "field",
+   "bbox": [
+    0.68,
+    0.69,
+    0.7,
+    0.72
+   ],
+   "confidence": 0.85,
+   "measures": {
+    "line": "L25",
+    "after": "PRV-AN"
+   },
+   "name": "pressure indicator",
+   "notes": "Drawn on the pressure regulator branch"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "from": "OPC-CTW3",
+   "to": "RX1",
+   "path": [
+    "RD-CTW3",
+    "FE-1"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-CTW-003 / 10\"-CTW-003",
+   "size": "14\"/10\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L2",
+   "from": "OPC-CTW4",
+   "to": "RX2",
+   "path": [
+    "RD-CTW4",
+    "FE-2"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-CTW-004 / 10\"-CTW-004",
+   "size": "14\"/10\"",
+   "service": "CTW"
+  },
+  {
+   "id": "L3",
+   "from": "RX1",
+   "to": "OPC-TW1",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-001",
+   "size": "14\"",
+   "service": "TW"
+  },
+  {
+   "id": "L4",
+   "from": "RX2",
+   "to": "OPC-TW2",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "14\"-TW-002",
+   "size": "14\"",
+   "service": "TW"
+  },
+  {
+   "id": "L5",
+   "from": "TK1",
+   "to": "IP1",
+   "path": [
+    "V-TK1B",
+    "V-IP1S"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-009",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L6",
+   "from": "IP1",
+   "to": "RX1",
+   "path": [
+    "RD-IP1",
+    "CV-IP1",
+    "STR-IP1"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-011",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L7",
+   "from": "TK2",
+   "to": "IP2",
+   "path": [
+    "V-TK2B",
+    "V-IP2S"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-010",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L8",
+   "from": "IP2",
+   "to": "RX2",
+   "path": [
+    "RD-IP2",
+    "SP-IP2-3",
+    "SP-IP2-2",
+    "SP-IP2-1"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-012",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L9",
+   "from": "TK1",
+   "to": "RX1",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.75,
+   "line_number": "4\"-LS-017",
+   "size": "4\"",
+   "service": "LS",
+   "notes": "From Storage 1 upper side nozzle to Reactor 1 top; read as overflow/gravity line"
+  },
+  {
+   "id": "L10",
+   "from": "TK2",
+   "to": "RX2",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.75,
+   "line_number": "4\"-LS-018",
+   "size": "4\"",
+   "service": "LS",
+   "notes": "From Storage 2 upper side nozzle to Reactor 2 top; read as overflow/gravity line"
+  },
+  {
+   "id": "L11",
+   "from": "TK1",
+   "to": "PU-9",
+   "path": [
+    "V-TK1R",
+    "RD-PU9S"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "4\"-LS-007",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L12",
+   "from": "PU-9",
+   "to": "TK2",
+   "path": [
+    "RD-PU9D",
+    "V-PU9D"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-008",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L13",
+   "from": "S-1",
+   "to": "STP",
+   "path": [
+    "RD-S1OUT",
+    "V-S1OUT",
+    "RD-STPS"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-LS-013",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L14",
+   "from": "STP",
+   "to": "TK1",
+   "path": [
+    "DR-STP",
+    "RD-STPD",
+    "V-LS005",
+    "CV-LS005"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "4\"-LS-005",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L15",
+   "from": {
+    "line": "L14",
+    "after": "RD-STPD"
+   },
+   "to": "TK2",
+   "path": [
+    "V-LS006",
+    "CV-LS006"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "4\"-LS-006",
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L16",
+   "from": "B-LIME",
+   "to": "S-1",
+   "path": [
+    "HOSE-L1",
+    "DR-L1"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-L-001",
+   "size": "4\"",
+   "service": "L"
+  },
+  {
+   "id": "L17",
+   "from": "SILO",
+   "to": "SCREW",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "service": "L",
+   "notes": "Silo cone via vibratory bin discharger to screw conveyor"
+  },
+  {
+   "id": "L18",
+   "from": "SCREW",
+   "to": "S-1",
+   "path": [
+    "RD-SCREW"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "size": "4\"",
+   "service": "L"
+  },
+  {
+   "id": "L19",
+   "from": "S-1",
+   "to": "B-VENT",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "service": "vent"
+  },
+  {
+   "id": "L20",
+   "from": "OPC-RW",
+   "to": "DR-RWEND",
+   "path": [
+    "BV-RW6",
+    "V-RW6",
+    "STR-RW6",
+    "DR-RW6",
+    "BL-RW",
+    "RD-RWEND"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-006",
+   "size": "4\"",
+   "service": "RW",
+   "notes": "Raw water header; ends at a 2\" capped ball valve"
+  },
+  {
+   "id": "L21",
+   "from": {
+    "line": "L20",
+    "after": "DR-RW6"
+   },
+   "to": {
+    "line": "L13",
+    "after": "V-S1OUT"
+   },
+   "path": [
+    "RD-RW7",
+    "BV-RW7A",
+    "HOSE-RW7",
+    "BV-RW7B"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.8,
+   "line_number": "4\"-RW-007",
+   "size": "4\"/2\"",
+   "service": "RW",
+   "notes": "Flush water hose connection into the slaker discharge line"
+  },
+  {
+   "id": "L22",
+   "from": {
+    "line": "L20",
+    "after": "BL-RW"
+   },
+   "to": "S-1",
+   "path": [
+    "V-RWS1"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "4\"-RW-XXX",
+   "size": "4\"",
+   "service": "RW",
+   "notes": "Raw (dilution) water to slaker; line number printed as RW-XXX"
+  },
+  {
+   "id": "L23",
+   "from": {
+    "line": "L20",
+    "after": "BL-RW"
+   },
+   "to": "ANNEX-TK",
+   "path": [
+    "BV-RW8",
+    "HOSE-RW8"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.85,
+   "line_number": "1 1/2\"-RW-008",
+   "size": "1 1/2\"",
+   "service": "RW"
+  },
+  {
+   "id": "L24",
+   "from": "ANNEX-TK",
+   "to": "ANNEX-UNIT",
+   "path": [
+    "RD-AN1"
+   ],
+   "flow_direction": "inferred",
+   "confidence": 0.7,
+   "size": "2\"",
+   "service": "RW"
+  },
+  {
+   "id": "L25",
+   "from": "ANNEX-UNIT",
+   "to": "B-SNV",
+   "path": [
+    "RV-AN",
+    "RD-AN2",
+    "PRV-AN",
+    "V-AN"
+   ],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "3/4\"",
+   "service": "RW"
+  },
+  {
+   "id": "L26",
+   "from": {
+    "line": "L25",
+    "after": "RD-AN2"
+   },
+   "to": "EXP-TK",
+   "path": [
+    "DR-EXP",
+    "V-EXP",
+    "HOSE-EXP"
+   ],
+   "flow_direction": "inferred",
+   "confidence": 0.75,
+   "size": "1/2\"",
+   "service": "RW"
+  },
+  {
+   "id": "L27",
+   "from": {
+    "line": "L9"
+   },
+   "to": "DR-TK1L",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "2\"",
+   "service": "LS"
+  },
+  {
+   "id": "L28",
+   "from": {
+    "line": "L10"
+   },
+   "to": "DR-TK2L",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "2\"",
+   "service": "LS"
+  },
+  {
+   "id": "L29",
+   "from": {
+    "line": "L11",
+    "after": "V-TK1R"
+   },
+   "to": "DR-TK1R",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "2\"",
+   "service": "LS"
+  },
+  {
+   "id": "L30",
+   "from": "TK1",
+   "to": "BL-TK1",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L31",
+   "from": "TK2",
+   "to": "BL-TK2",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "4\"",
+   "service": "LS"
+  },
+  {
+   "id": "L32",
+   "from": {
+    "line": "L12",
+    "after": "V-PU9D"
+   },
+   "to": "CAP-LS008",
+   "path": [],
+   "flow_direction": "shown",
+   "confidence": 0.7,
+   "size": "4\"",
+   "service": "LS"
+  }
+ ],
+ "signals": [
+  {
+   "from": "FE-1",
+   "to": "FIT-1",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.85
+  },
+  {
+   "from": "FE-2",
+   "to": "FIT-2",
+   "type": "electrical",
+   "purpose": "measurement",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R11",
+   "to": "R1-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R12",
+   "to": "R1-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R13",
+   "to": "R1-3",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R14",
+   "to": "R1-4",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R21",
+   "to": "R2-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R22",
+   "to": "R2-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R23",
+   "to": "R2-3",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-R24",
+   "to": "R2-4",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-A1",
+   "to": "AG-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-A2",
+   "to": "AG-2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-S1",
+   "to": "IP1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-S2a",
+   "to": "IP2",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-S2b",
+   "to": "STP",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-5",
+   "to": "S-1",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-9",
+   "to": "PU-9",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-V1",
+   "to": "VBD",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-C1",
+   "to": "SCREW",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  },
+  {
+   "from": "HS-A5",
+   "to": "ANNEX-UNIT",
+   "type": "electrical",
+   "purpose": "control",
+   "confidence": 0.85
+  }
+ ],
+ "off_page_connectors": [
+  {
+   "id": "OPC-TW2",
+   "direction": "out",
+   "name": "TREATED WATER M702",
+   "other_drawing": "M702",
+   "line_number": "14\"-TW-002",
+   "bbox": [
+    0.04,
+    0.03,
+    0.11,
+    0.06
+   ]
+  },
+  {
+   "id": "OPC-TW1",
+   "direction": "out",
+   "name": "TREATED WATER M702",
+   "other_drawing": "M702",
+   "line_number": "14\"-TW-001",
+   "bbox": [
+    0.04,
+    0.08,
+    0.11,
+    0.11
+   ]
+  },
+  {
+   "id": "OPC-CTW3",
+   "direction": "in",
+   "name": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "other_drawing": "M702",
+   "line_number": "14\"-CTW-003",
+   "bbox": [
+    0.04,
+    0.81,
+    0.11,
+    0.85
+   ]
+  },
+  {
+   "id": "OPC-CTW4",
+   "direction": "in",
+   "name": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "other_drawing": "M702",
+   "line_number": "14\"-CTW-004",
+   "bbox": [
+    0.04,
+    0.88,
+    0.11,
+    0.92
+   ]
+  },
+  {
+   "id": "OPC-RW",
+   "direction": "in",
+   "name": "RAW WATER M702",
+   "other_drawing": "M702",
+   "line_number": "4\"-RW-006",
+   "bbox": [
+    0.82,
+    0.28,
+    0.88,
+    0.31
+   ]
+  }
+ ],
+ "boundaries": [
+  {
+   "id": "B-LIME",
+   "name": "LIME TRUCK",
+   "direction": "source",
+   "bbox": [
+    0.61,
+    0.03,
+    0.68,
+    0.08
+   ]
+  },
+  {
+   "id": "B-SNV",
+   "name": "ANNEX S.N.V.",
+   "direction": "sink",
+   "bbox": [
+    0.64,
+    0.81,
+    0.67,
+    0.84
+   ]
+  },
+  {
+   "id": "B-VENT",
+   "name": "VENT TO OUTDOORS",
+   "direction": "sink",
+   "bbox": [
+    0.62,
+    0.33,
+    0.64,
+    0.36
+   ]
+  }
+ ],
+ "tiles_reviewed": [
+  "r1c1",
+  "r1c2",
+  "r1c3",
+  "r1c4",
+  "r2c1",
+  "r2c2",
+  "r2c3",
+  "r2c4",
+  "r3c1",
+  "r3c2",
+  "r3c3",
+  "r3c4"
+ ],
+ "unreadable": []
+}
