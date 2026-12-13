@@ -715,7 +715,7 @@ CATALOG = FaultCatalog(
             competitors=("agitator degraded", "acidity pulsing", "suction blockage"),
         ),
         RootCause(
-            id="RC-E2", name="agitator", label="Storage 1 agitator AG-1 degraded",
+            id="RC-E2", name="agitator_degraded", label="Storage 1 agitator AG-1 degraded",
             symptom="S5", layer=6, component="Storage 1 agitator AG-1",
             mechanism=(
                 "AG-1 loses pumping (worn or broken blade). Solids settle in Storage 1 and the "

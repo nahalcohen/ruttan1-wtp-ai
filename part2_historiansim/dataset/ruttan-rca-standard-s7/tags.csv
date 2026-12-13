@@ -1,0 +1,95 @@
+tag,description,units,range_lo,range_hi,instrument_class,role,loop,dcs_node,transport_lag_s,compression_deadband_pct,sensor_lag_s,update_period_s,unit
+AIC-12.MODE,"Reactor 1 pH, AE-12 controller mode",-,0.0,2.0,status,MODE,AIC-12,NODE-RX,0.0,0.0,0.0,10.0,RX-1
+AIC-12.OP,pH controller output (lime slurry flow demand),%,0.0,100.0,valve,OP,AIC-12,NODE-RX,0.0,0.2,3.0,10.0,RX-1
+AIC-12.PV,"Reactor 1 pH, AE-12",pH,0.0,14.0,ph,PV,AIC-12,NODE-RX,0.0,0.2,20.0,10.0,RX-1
+AIC-12.SP,Reactor 1 pH setpoint,pH,0.0,14.0,status,SP,AIC-12,NODE-RX,0.0,0.0,0.0,10.0,RX-1
+AIR-PIC-202.MODE,Instrument air pressure mode,-,0.0,2.0,status,MODE,AIR-PIC-202,NODE-F,0.0,0.0,0.0,10.0,IA-SKID
+AIR-PIC-202.OP,Instrument air pressure output,%,0.0,100.0,valve,OP,AIR-PIC-202,NODE-F,0.0,0.2,3.0,10.0,IA-SKID
+AIR-PIC-202.PV,Instrument air pressure,barg,0.0,20.0,pressure,PV,AIR-PIC-202,NODE-F,0.0,0.4,1.5,10.0,IA-SKID
+AIR-PIC-202.SP,Instrument air pressure setpoint,barg,0.0,20.0,status,SP,AIR-PIC-202,NODE-F,0.0,0.0,0.0,10.0,IA-SKID
+AIR-TIC-201.MODE,Instrument air temperature mode,-,0.0,2.0,status,MODE,AIR-TIC-201,NODE-E,0.0,0.0,0.0,10.0,IA-SKID
+AIR-TIC-201.OP,Instrument air temperature output,%,0.0,100.0,valve,OP,AIR-TIC-201,NODE-E,0.0,0.2,3.0,10.0,IA-SKID
+AIR-TIC-201.PV,Instrument air temperature,degC,0.0,150.0,temperature,PV,AIR-TIC-201,NODE-E,0.0,0.15,45.0,10.0,IA-SKID
+AIR-TIC-201.SP,Instrument air temperature setpoint,degC,0.0,150.0,status,SP,AIR-TIC-201,NODE-E,0.0,0.0,0.0,10.0,IA-SKID
+AIT-10,AMD feed conductivity,uS/cm,0.0,10000.0,temperature,IND,,NODE-RX,0.0,0.15,45.0,10.0,RX-1
+AIT-13,"Reactor 1 pH, second probe",pH,0.0,14.0,ph,IND,,NODE-RX,0.0,0.2,20.0,10.0,RX-1
+CALC-DOSE,"Lime dose, kg CaO per m3 of AMD treated",kg/m3,0.0,3.0,calculated,CALC,,NODE-LS,0.0,0.4,0.0,10.0,RX-1
+CALC-PUMPEFF,"Injection Pump 1 volumetric efficiency, measured flow over displacement",%,0.0,120.0,calculated,CALC,,NODE-LS,0.0,0.4,0.0,10.0,RX-1
+CW-FIC-201.MODE,Cooling water skid flow mode,-,0.0,2.0,status,MODE,CW-FIC-201,NODE-D,0.0,0.0,0.0,10.0,CW-SKID
+CW-FIC-201.OP,Cooling water skid flow output,%,0.0,100.0,valve,OP,CW-FIC-201,NODE-D,0.0,0.2,3.0,10.0,CW-SKID
+CW-FIC-201.PV,Cooling water skid flow,m3/h,0.0,200.0,flow,PV,CW-FIC-201,NODE-D,0.0,0.4,2.0,10.0,CW-SKID
+CW-FIC-201.SP,Cooling water skid flow setpoint,m3/h,0.0,200.0,status,SP,CW-FIC-201,NODE-D,0.0,0.0,0.0,10.0,CW-SKID
+CW-FIC-205.MODE,Cooling water skid flow mode,-,0.0,2.0,status,MODE,CW-FIC-205,NODE-E,0.0,0.0,0.0,10.0,CW-SKID
+CW-FIC-205.OP,Cooling water skid flow output,%,0.0,100.0,valve,OP,CW-FIC-205,NODE-E,0.0,0.2,3.0,10.0,CW-SKID
+CW-FIC-205.PV,Cooling water skid flow,m3/h,0.0,200.0,flow,PV,CW-FIC-205,NODE-E,0.0,0.4,2.0,10.0,CW-SKID
+CW-FIC-205.SP,Cooling water skid flow setpoint,m3/h,0.0,200.0,status,SP,CW-FIC-205,NODE-E,0.0,0.0,0.0,10.0,CW-SKID
+CW-LIC-204.MODE,Cooling water skid level mode,-,0.0,2.0,status,MODE,CW-LIC-204,NODE-D,0.0,0.0,0.0,10.0,CW-SKID
+CW-LIC-204.OP,Cooling water skid level output,%,0.0,100.0,valve,OP,CW-LIC-204,NODE-D,0.0,0.2,3.0,10.0,CW-SKID
+CW-LIC-204.PV,Cooling water skid level,m,0.0,5.0,level,PV,CW-LIC-204,NODE-D,0.0,0.3,8.0,10.0,CW-SKID
+CW-LIC-204.SP,Cooling water skid level setpoint,m,0.0,5.0,status,SP,CW-LIC-204,NODE-D,0.0,0.0,0.0,10.0,CW-SKID
+CW-PIC-203.MODE,Cooling water skid pressure mode,-,0.0,2.0,status,MODE,CW-PIC-203,NODE-F,0.0,0.0,0.0,10.0,CW-SKID
+CW-PIC-203.OP,Cooling water skid pressure output,%,0.0,100.0,valve,OP,CW-PIC-203,NODE-F,0.0,0.2,3.0,10.0,CW-SKID
+CW-PIC-203.PV,Cooling water skid pressure,barg,0.0,20.0,pressure,PV,CW-PIC-203,NODE-F,0.0,0.4,1.5,10.0,CW-SKID
+CW-PIC-203.SP,Cooling water skid pressure setpoint,barg,0.0,20.0,status,SP,CW-PIC-203,NODE-F,0.0,0.0,0.0,10.0,CW-SKID
+CW-TIC-202.MODE,Cooling water skid temperature mode,-,0.0,2.0,status,MODE,CW-TIC-202,NODE-E,0.0,0.0,0.0,10.0,CW-SKID
+CW-TIC-202.OP,Cooling water skid temperature output,%,0.0,100.0,valve,OP,CW-TIC-202,NODE-E,0.0,0.2,3.0,10.0,CW-SKID
+CW-TIC-202.PV,Cooling water skid temperature,degC,0.0,150.0,temperature,PV,CW-TIC-202,NODE-E,0.0,0.15,45.0,10.0,CW-SKID
+CW-TIC-202.SP,Cooling water skid temperature setpoint,degC,0.0,150.0,status,SP,CW-TIC-202,NODE-E,0.0,0.0,0.0,10.0,CW-SKID
+DIT-1,"Lime slurry density, Storage 1 outlet",kg/m3,1000.0,1300.0,level,IND,,NODE-LS,0.0,0.3,8.0,10.0,RX-1
+FIC-1.MODE,"AMD feed flow to Reactor 1, FIT-1 controller mode",-,0.0,2.0,status,MODE,FIC-1,NODE-PS,0.0,0.0,0.0,10.0,RX-1
+FIC-1.OP,Pit pump VFD SC-15 speed demand,%,0.0,100.0,valve,OP,FIC-1,NODE-PS,0.0,0.2,3.0,10.0,RX-1
+FIC-1.PV,"AMD feed flow to Reactor 1, FIT-1",m3/h,0.0,1500.0,flow,PV,FIC-1,NODE-PS,0.0,0.4,2.0,10.0,RX-1
+FIC-1.SP,AMD feed flow setpoint,m3/h,0.0,1500.0,status,SP,FIC-1,NODE-PS,0.0,0.0,0.0,10.0,RX-1
+FIC-11.MODE,"Lime slurry flow to Reactor 1, FIT-11 controller mode",-,0.0,2.0,status,MODE,FIC-11,NODE-LS,0.0,0.0,0.0,10.0,RX-1
+FIC-11.OP,Injection Pump 1 VFD SC-S1 speed demand,%,0.0,100.0,valve,OP,FIC-11,NODE-LS,0.0,0.2,3.0,10.0,RX-1
+FIC-11.PV,"Lime slurry flow to Reactor 1, FIT-11",m3/h,-1.0,12.0,flow,PV,FIC-11,NODE-LS,0.0,0.4,2.0,10.0,RX-1
+FIC-11.SP,Lime slurry flow setpoint,m3/h,-1.0,12.0,status,SP,FIC-11,NODE-LS,0.0,0.2,0.0,10.0,RX-1
+JI-15,Pit pump pair motor power,kW,0.0,250.0,power,IND,,NODE-PS,0.0,0.4,4.0,10.0,RX-1
+JI-A1,Storage 1 agitator AG-1 motor power,kW,0.0,15.0,power,IND,,NODE-LS,0.0,0.4,4.0,10.0,RX-1
+JI-S1,Injection Pump 1 motor power,kW,0.0,15.0,power,IND,,NODE-LS,0.0,0.4,4.0,10.0,RX-1
+LIC-1.MODE,"Storage 1 level, LT-1 controller mode",-,0.0,2.0,status,MODE,LIC-1,NODE-LS,0.0,0.0,0.0,10.0,RX-1
+LIC-1.OP,Slaker transfer pump VFD speed demand,%,0.0,100.0,valve,OP,LIC-1,NODE-LS,0.0,0.2,3.0,10.0,RX-1
+LIC-1.PV,"Storage 1 level, LT-1",m,0.0,5.0,level,PV,LIC-1,NODE-LS,0.0,0.3,8.0,10.0,RX-1
+LIC-1.SP,Storage 1 level setpoint,m,0.0,5.0,status,SP,LIC-1,NODE-LS,0.0,0.0,0.0,10.0,RX-1
+LIT-12,Reactor 1 level,m,0.0,3.5,level,IND,,NODE-RX,0.0,0.3,8.0,10.0,RX-1
+LIT-PIT,Open pit water elevation,m,255.0,275.0,level,IND,,NODE-PS,0.0,0.3,8.0,10.0,RX-1
+N2-FIC-204.MODE,Nitrogen header flow mode,-,0.0,2.0,status,MODE,N2-FIC-204,NODE-F,0.0,0.0,0.0,10.0,N2-HDR
+N2-FIC-204.OP,Nitrogen header flow output,%,0.0,100.0,valve,OP,N2-FIC-204,NODE-F,0.0,0.2,3.0,10.0,N2-HDR
+N2-FIC-204.PV,Nitrogen header flow,m3/h,0.0,200.0,flow,PV,N2-FIC-204,NODE-F,0.0,0.4,2.0,10.0,N2-HDR
+N2-FIC-204.SP,Nitrogen header flow setpoint,m3/h,0.0,200.0,status,SP,N2-FIC-204,NODE-F,0.0,0.0,0.0,10.0,N2-HDR
+N2-LIC-203.MODE,Nitrogen header level mode,-,0.0,2.0,status,MODE,N2-LIC-203,NODE-E,0.0,0.0,0.0,10.0,N2-HDR
+N2-LIC-203.OP,Nitrogen header level output,%,0.0,100.0,valve,OP,N2-LIC-203,NODE-E,0.0,0.2,3.0,10.0,N2-HDR
+N2-LIC-203.PV,Nitrogen header level,m,0.0,5.0,level,PV,N2-LIC-203,NODE-E,0.0,0.3,8.0,10.0,N2-HDR
+N2-LIC-203.SP,Nitrogen header level setpoint,m,0.0,5.0,status,SP,N2-LIC-203,NODE-E,0.0,0.0,0.0,10.0,N2-HDR
+N2-PIC-202.MODE,Nitrogen header pressure mode,-,0.0,2.0,status,MODE,N2-PIC-202,NODE-D,0.0,0.0,0.0,10.0,N2-HDR
+N2-PIC-202.OP,Nitrogen header pressure output,%,0.0,100.0,valve,OP,N2-PIC-202,NODE-D,0.0,0.2,3.0,10.0,N2-HDR
+N2-PIC-202.PV,Nitrogen header pressure,barg,0.0,20.0,pressure,PV,N2-PIC-202,NODE-D,0.0,0.4,1.5,10.0,N2-HDR
+N2-PIC-202.SP,Nitrogen header pressure setpoint,barg,0.0,20.0,status,SP,N2-PIC-202,NODE-D,0.0,0.0,0.0,10.0,N2-HDR
+N2-TIC-201.MODE,Nitrogen header temperature mode,-,0.0,2.0,status,MODE,N2-TIC-201,NODE-F,0.0,0.0,0.0,10.0,N2-HDR
+N2-TIC-201.OP,Nitrogen header temperature output,%,0.0,100.0,valve,OP,N2-TIC-201,NODE-F,0.0,0.2,3.0,10.0,N2-HDR
+N2-TIC-201.PV,Nitrogen header temperature,degC,0.0,150.0,temperature,PV,N2-TIC-201,NODE-F,0.0,0.15,45.0,10.0,N2-HDR
+N2-TIC-201.SP,Nitrogen header temperature setpoint,degC,0.0,150.0,status,SP,N2-TIC-201,NODE-F,0.0,0.0,0.0,10.0,N2-HDR
+PIT-10,"AMD header pressure at pit rim, 10""-CTW-003",bar(g),0.0,3.0,pressure,IND,,NODE-PS,0.0,0.4,1.5,10.0,RX-1
+PIT-11,"Injection Pump 1 discharge pressure, 4""-LS-011",bar(g),0.0,4.0,pressure,IND,,NODE-LS,0.0,0.4,1.5,10.0,RX-1
+SD-FIC-204.MODE,Surge drum flow mode,-,0.0,2.0,status,MODE,SD-FIC-204,NODE-D,0.0,0.0,0.0,10.0,SD-101
+SD-FIC-204.OP,Surge drum flow output,%,0.0,100.0,valve,OP,SD-FIC-204,NODE-D,0.0,0.2,3.0,10.0,SD-101
+SD-FIC-204.PV,Surge drum flow,m3/h,0.0,200.0,flow,PV,SD-FIC-204,NODE-D,0.0,0.4,2.0,10.0,SD-101
+SD-FIC-204.SP,Surge drum flow setpoint,m3/h,0.0,200.0,status,SP,SD-FIC-204,NODE-D,0.0,0.0,0.0,10.0,SD-101
+SD-LIC-203.MODE,Surge drum level mode,-,0.0,2.0,status,MODE,SD-LIC-203,NODE-F,0.0,0.0,0.0,10.0,SD-101
+SD-LIC-203.OP,Surge drum level output,%,0.0,100.0,valve,OP,SD-LIC-203,NODE-F,0.0,0.2,3.0,10.0,SD-101
+SD-LIC-203.PV,Surge drum level,m,0.0,5.0,level,PV,SD-LIC-203,NODE-F,0.0,0.3,8.0,10.0,SD-101
+SD-LIC-203.SP,Surge drum level setpoint,m,0.0,5.0,status,SP,SD-LIC-203,NODE-F,0.0,0.0,0.0,10.0,SD-101
+SD-PIC-202.MODE,Surge drum pressure mode,-,0.0,2.0,status,MODE,SD-PIC-202,NODE-E,0.0,0.0,0.0,10.0,SD-101
+SD-PIC-202.OP,Surge drum pressure output,%,0.0,100.0,valve,OP,SD-PIC-202,NODE-E,0.0,0.2,3.0,10.0,SD-101
+SD-PIC-202.PV,Surge drum pressure,barg,0.0,20.0,pressure,PV,SD-PIC-202,NODE-E,0.0,0.4,1.5,10.0,SD-101
+SD-PIC-202.SP,Surge drum pressure setpoint,barg,0.0,20.0,status,SP,SD-PIC-202,NODE-E,0.0,0.0,0.0,10.0,SD-101
+SD-TIC-201.MODE,Surge drum temperature mode,-,0.0,2.0,status,MODE,SD-TIC-201,NODE-D,0.0,0.0,0.0,10.0,SD-101
+SD-TIC-201.OP,Surge drum temperature output,%,0.0,100.0,valve,OP,SD-TIC-201,NODE-D,0.0,0.2,3.0,10.0,SD-101
+SD-TIC-201.PV,Surge drum temperature,degC,0.0,150.0,temperature,PV,SD-TIC-201,NODE-D,0.0,0.15,45.0,10.0,SD-101
+SD-TIC-201.SP,Surge drum temperature setpoint,degC,0.0,150.0,status,SP,SD-TIC-201,NODE-D,0.0,0.0,0.0,10.0,SD-101
+SI-15,Pit pump PU-15 / PU-2 VFD speed feedback,%,0.0,100.0,valve,IND,,NODE-PS,0.0,0.2,3.0,10.0,RX-1
+SI-S1,Injection Pump 1 VFD speed feedback,%,0.0,100.0,valve,IND,,NODE-LS,0.0,0.2,3.0,10.0,RX-1
+SI-STP,Slaker transfer pump VFD speed feedback,%,0.0,100.0,valve,IND,,NODE-LS,0.0,0.2,3.0,10.0,RX-1
+TI-10,AMD feed temperature,degC,-5.0,35.0,temperature,IND,,NODE-RX,0.0,0.15,45.0,10.0,RX-1
+TI-12,Reactor 1 temperature (pH probe element),degC,-5.0,35.0,temperature,IND,,NODE-RX,0.0,0.15,45.0,10.0,RX-1
+TI-901,Ambient temperature,degC,-40.0,40.0,temperature,IND,,NODE-RX,0.0,0.15,45.0,10.0,RX-1

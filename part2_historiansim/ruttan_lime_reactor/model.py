@@ -126,6 +126,7 @@ class RuttanLimeReactor(UnitModel):
             "Q_stp_max": 10.0 / 3600,    # m3/s
             "area_s": 16.6,              # m2
             "h_suction": 0.35,           # m, injection pump loses suction below this
+            "h_nozzle": 0.15,            # m, outlet nozzle above the tank floor
             "hs_design": 2.5,            # m, Storage 1 normal level
             "P_ag": 7.5,                 # kW agitator AG-1 at design
             "strat": 0.6,                # outlet solids shortfall per unit agitator loss
@@ -177,7 +178,7 @@ class RuttanLimeReactor(UnitModel):
 
     def suction_factor(self, hs: float, p: dict) -> float:
         """Injection pump starves as Storage 1 runs dry."""
-        x = hs / p["h_suction"]
+        x = (hs - p["h_nozzle"]) / (p["h_suction"] - p["h_nozzle"])
         return 1.0 if x >= 1.0 else max(x, 0.0) ** 2
 
     def slurry_flow(self, n: float, hs: float, p: dict) -> float:

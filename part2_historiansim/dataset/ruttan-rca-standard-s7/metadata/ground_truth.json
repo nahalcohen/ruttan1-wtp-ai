@@ -1,0 +1,1224 @@
+{
+  "scenario": "ruttan-rca",
+  "unit": "ruttan_lime_reactor",
+  "recipe": "rca-benchmark",
+  "seed": 7,
+  "historiansim_version": "0.1.0",
+  "config_hash": "e3bc68e6709619d7",
+  "difficulty": "standard",
+  "duration_s": 7776000.0,
+  "dt_scan_s": 10.0,
+  "baseline_end_s": 1209600.0,
+  "withheld_tags": [],
+  "cleanings_s": [],
+  "background_degradation": [],
+  "symptom_classes": {
+    "S1": {
+      "label": "lime slurry demand rising, reactor pH on setpoint",
+      "first_observable": "FIC-11.SP",
+      "description": "Reactor pH holds its setpoint, but the pH controller is asking for more lime slurry every day. Either the water needs more base, or each cubic metre of slurry delivers less, or the pH reading the controller sees has changed. The feed conductivity, the slurry density and the second pH probe decide which.",
+      "candidate_causes": [
+        "RC-A1",
+        "RC-A2",
+        "RC-A3",
+        "RC-A4"
+      ],
+      "discrimination_matrix": {
+        "AIC-12.PV": {
+          "RC-A1": "unspecified",
+          "RC-A2": "unspecified",
+          "RC-A3": "flat",
+          "RC-A4": "unspecified"
+        },
+        "AIT-10": {
+          "RC-A1": "rises",
+          "RC-A2": "flat",
+          "RC-A3": "flat",
+          "RC-A4": "flat"
+        },
+        "AIT-13": {
+          "RC-A1": "flat",
+          "RC-A2": "flat",
+          "RC-A3": "rises",
+          "RC-A4": "flat"
+        },
+        "CALC-DOSE": {
+          "RC-A1": "rises",
+          "RC-A2": "flat",
+          "RC-A3": "rises",
+          "RC-A4": "rises"
+        },
+        "DIT-1": {
+          "RC-A1": "flat",
+          "RC-A2": "falls",
+          "RC-A3": "flat",
+          "RC-A4": "flat"
+        },
+        "FIC-11.SP": {
+          "RC-A1": "rises",
+          "RC-A2": "rises",
+          "RC-A3": "unspecified",
+          "RC-A4": "rises"
+        }
+      }
+    },
+    "S2": {
+      "label": "lime slurry flow per unit pump speed falling",
+      "first_observable": "CALC-PUMPEFF",
+      "description": "The injection pump delivers less measured slurry for each percent of speed. The pump, the line it pushes into, or the flowmeter that measures it has changed.",
+      "candidate_causes": [
+        "RC-B1",
+        "RC-B2",
+        "RC-B3"
+      ],
+      "discrimination_matrix": {
+        "CALC-DOSE": {
+          "RC-B1": "flat",
+          "RC-B2": "unspecified",
+          "RC-B3": "falls"
+        },
+        "CALC-PUMPEFF": {
+          "RC-B1": "falls",
+          "RC-B2": "falls",
+          "RC-B3": "falls"
+        },
+        "FIC-11.SP": {
+          "RC-B1": "unspecified",
+          "RC-B2": "unspecified",
+          "RC-B3": "falls"
+        },
+        "JI-S1": {
+          "RC-B1": "unspecified",
+          "RC-B2": "rises",
+          "RC-B3": "unspecified"
+        },
+        "PIT-11": {
+          "RC-B1": "flat",
+          "RC-B2": "rises",
+          "RC-B3": "flat"
+        },
+        "SI-S1": {
+          "RC-B1": "rises",
+          "RC-B2": "rises",
+          "RC-B3": "flat"
+        }
+      }
+    },
+    "S3": {
+      "label": "pit pumps working harder, feed flow on setpoint",
+      "first_observable": "SI-15",
+      "description": "Feed flow holds its setpoint, but the pit pump VFD runs faster and draws more power to deliver it. Either the lift has grown, the pumps have lost head, the line has more resistance, or more water is really flowing than the meter says.",
+      "candidate_causes": [
+        "RC-C1",
+        "RC-C2",
+        "RC-C3",
+        "RC-C4"
+      ],
+      "discrimination_matrix": {
+        "FIC-11.SP": {
+          "RC-C1": "unspecified",
+          "RC-C2": "unspecified",
+          "RC-C3": "unspecified",
+          "RC-C4": "rises"
+        },
+        "JI-15": {
+          "RC-C1": "rises",
+          "RC-C2": "rises",
+          "RC-C3": "unspecified",
+          "RC-C4": "unspecified"
+        },
+        "LIT-12": {
+          "RC-C1": "unspecified",
+          "RC-C2": "unspecified",
+          "RC-C3": "flat",
+          "RC-C4": "rises"
+        },
+        "LIT-PIT": {
+          "RC-C1": "falls",
+          "RC-C2": "flat",
+          "RC-C3": "flat",
+          "RC-C4": "flat"
+        },
+        "PIT-10": {
+          "RC-C1": "flat",
+          "RC-C2": "flat",
+          "RC-C3": "rises",
+          "RC-C4": "rises"
+        },
+        "SI-15": {
+          "RC-C1": "rises",
+          "RC-C2": "rises",
+          "RC-C3": "rises",
+          "RC-C4": "unspecified"
+        }
+      }
+    },
+    "S4": {
+      "label": "reactor pH off target",
+      "first_observable": "AIC-12.PV",
+      "description": "Reactor pH has left its setpoint, or the two pH probes disagree suddenly. Lime has stopped arriving, the control system has stopped acting, the water has changed abruptly, or a probe is wrong.",
+      "candidate_causes": [
+        "RC-D1",
+        "RC-D2",
+        "RC-D3",
+        "RC-D4",
+        "RC-D5"
+      ],
+      "discrimination_matrix": {
+        "AIC-12.MODE": {
+          "RC-D1": "steps",
+          "RC-D2": "unspecified",
+          "RC-D3": "unspecified",
+          "RC-D4": "unspecified",
+          "RC-D5": "unspecified"
+        },
+        "AIC-12.PV": {
+          "RC-D1": "erratic",
+          "RC-D2": "falls",
+          "RC-D3": "unspecified",
+          "RC-D4": "unspecified",
+          "RC-D5": "falls"
+        },
+        "AIT-10": {
+          "RC-D1": "flat",
+          "RC-D2": "unspecified",
+          "RC-D3": "flat",
+          "RC-D4": "flat",
+          "RC-D5": "steps"
+        },
+        "AIT-13": {
+          "RC-D1": "unspecified",
+          "RC-D2": "unspecified",
+          "RC-D3": "unspecified",
+          "RC-D4": "falls",
+          "RC-D5": "unspecified"
+        },
+        "CALC-DOSE": {
+          "RC-D1": "unspecified",
+          "RC-D2": "unspecified",
+          "RC-D3": "unspecified",
+          "RC-D4": "falls",
+          "RC-D5": "unspecified"
+        },
+        "FIC-11.PV": {
+          "RC-D1": "unspecified",
+          "RC-D2": "falls",
+          "RC-D3": "unspecified",
+          "RC-D4": "unspecified",
+          "RC-D5": "unspecified"
+        },
+        "FIC-11.SP": {
+          "RC-D1": "frozen",
+          "RC-D2": "unspecified",
+          "RC-D3": "unspecified",
+          "RC-D4": "falls",
+          "RC-D5": "rises"
+        },
+        "JI-S1": {
+          "RC-D1": "unspecified",
+          "RC-D2": "falls",
+          "RC-D3": "unspecified",
+          "RC-D4": "unspecified",
+          "RC-D5": "unspecified"
+        },
+        "LIC-1.PV": {
+          "RC-D1": "unspecified",
+          "RC-D2": "unspecified",
+          "RC-D3": "falls",
+          "RC-D4": "unspecified",
+          "RC-D5": "unspecified"
+        },
+        "SI-S1": {
+          "RC-D1": "unspecified",
+          "RC-D2": "unspecified",
+          "RC-D3": "unspecified",
+          "RC-D4": "unspecified",
+          "RC-D5": "rises"
+        },
+        "SI-STP": {
+          "RC-D1": "unspecified",
+          "RC-D2": "unspecified",
+          "RC-D3": "rises",
+          "RC-D4": "unspecified",
+          "RC-D5": "unspecified"
+        }
+      }
+    },
+    "S5": {
+      "label": "cycling on the feed or lime side",
+      "first_observable": "AIC-12.PV",
+      "description": "Something on the feed or lime side has started to cycle with a period of tens of minutes to hours. The question is where the oscillation enters: the pit pumps, the water, Storage 1 or the injection pump.",
+      "candidate_causes": [
+        "RC-E1",
+        "RC-E2",
+        "RC-E3",
+        "RC-E4"
+      ],
+      "discrimination_matrix": {
+        "AIC-12.PV": {
+          "RC-E1": "unspecified",
+          "RC-E2": "unspecified",
+          "RC-E3": "erratic",
+          "RC-E4": "unspecified"
+        },
+        "AIT-10": {
+          "RC-E1": "flat",
+          "RC-E2": "flat",
+          "RC-E3": "erratic",
+          "RC-E4": "flat"
+        },
+        "CALC-PUMPEFF": {
+          "RC-E1": "unspecified",
+          "RC-E2": "unspecified",
+          "RC-E3": "unspecified",
+          "RC-E4": "falls"
+        },
+        "DIT-1": {
+          "RC-E1": "flat",
+          "RC-E2": "erratic",
+          "RC-E3": "flat",
+          "RC-E4": "flat"
+        },
+        "JI-15": {
+          "RC-E1": "erratic",
+          "RC-E2": "unspecified",
+          "RC-E3": "unspecified",
+          "RC-E4": "unspecified"
+        },
+        "JI-A1": {
+          "RC-E1": "unspecified",
+          "RC-E2": "falls",
+          "RC-E3": "unspecified",
+          "RC-E4": "flat"
+        },
+        "SI-15": {
+          "RC-E1": "erratic",
+          "RC-E2": "flat",
+          "RC-E3": "flat",
+          "RC-E4": "unspecified"
+        },
+        "SI-S1": {
+          "RC-E1": "flat",
+          "RC-E2": "unspecified",
+          "RC-E3": "unspecified",
+          "RC-E4": "erratic"
+        }
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "EP-001",
+      "class": "fault",
+      "severity": "moderate",
+      "true_onset_s": 1264738.0,
+      "true_end_s": 1793612.1,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S2",
+      "symptom_label": "lime slurry flow per unit pump speed falling",
+      "true_root_cause": "RC-B1",
+      "true_root_cause_name": "stator_wear",
+      "true_root_cause_label": "Injection Pump 1 stator wear",
+      "mechanism": "The elastomer stator of the progressive cavity pump wears, so more slurry slips back past the rotor. FIC-11 runs the pump faster to hold the flow.",
+      "failed_component": "Injection Pump 1",
+      "candidate_causes": [
+        "RC-B1",
+        "RC-B2",
+        "RC-B3"
+      ],
+      "injection_layer": 6,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "SI-S1",
+          "expected": "rises",
+          "note": "the pump runs faster for the same flow",
+          "rules_in": [
+            "RC-B1",
+            "RC-B2"
+          ],
+          "rules_out": [
+            "RC-B3"
+          ],
+          "available": true,
+          "observed_change": 6.0546875
+        },
+        {
+          "tag": "CALC-PUMPEFF",
+          "expected": "falls",
+          "note": "less slurry per revolution",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -13.352262330837519
+        },
+        {
+          "tag": "PIT-11",
+          "expected": "flat",
+          "note": "discharge pressure normal",
+          "rules_in": [],
+          "rules_out": [
+            "RC-B2"
+          ],
+          "available": true,
+          "observed_change": -0.0009765625
+        },
+        {
+          "tag": "CALC-DOSE",
+          "expected": "flat",
+          "note": "the lime delivered is unchanged",
+          "rules_in": [],
+          "rules_out": [
+            "RC-B3"
+          ],
+          "available": true,
+          "observed_change": -0.0006690895732713864
+        }
+      ],
+      "first_observable_tag": "JI-S1",
+      "first_observable_s": 1265568.0,
+      "detection_lead_s": 830.0,
+      "propagation": [
+        [
+          "SI-S1",
+          0.0
+        ],
+        [
+          "CALC-PUMPEFF",
+          0.0
+        ]
+      ],
+      "uncontaminated_window_s": 701674.2,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 43730.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-002",
+      "class": "fault",
+      "severity": "moderate",
+      "true_onset_s": 1966412.1,
+      "true_end_s": 2512190.2,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S1",
+      "symptom_label": "lime slurry demand rising, reactor pH on setpoint",
+      "true_root_cause": "RC-A2",
+      "true_root_cause_name": "weak_slurry",
+      "true_root_cause_label": "Weak slurry from the slaker",
+      "mechanism": "The slaker makes thinner slurry (low lime feed from the screw, or too much slaking water). It reaches the reactor through the 10 h hold-up of Storage 1, so the slurry density falls slowly and the pH controller makes up the difference with more volume.",
+      "failed_component": "slaker S-1",
+      "candidate_causes": [
+        "RC-A1",
+        "RC-A2",
+        "RC-A3",
+        "RC-A4"
+      ],
+      "injection_layer": 4,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "DIT-1",
+          "expected": "falls",
+          "note": "the slurry leaving Storage 1 is less dense",
+          "rules_in": [
+            "RC-A2"
+          ],
+          "rules_out": [
+            "RC-A1",
+            "RC-A3",
+            "RC-A4"
+          ],
+          "available": true,
+          "observed_change": -16.40625
+        },
+        {
+          "tag": "FIC-11.SP",
+          "expected": "rises",
+          "note": "more slurry volume for the same lime",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": 0.994251607237939
+        },
+        {
+          "tag": "CALC-DOSE",
+          "expected": "flat",
+          "note": "the CaO delivered per cubic metre is unchanged",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A1",
+            "RC-A3",
+            "RC-A4"
+          ],
+          "available": true,
+          "observed_change": -0.06779062753006904
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "the water is unchanged",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A1"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        },
+        {
+          "tag": "AIT-13",
+          "expected": "flat",
+          "note": "both probes agree",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A3"
+          ],
+          "available": true,
+          "observed_change": -0.01025390625
+        }
+      ],
+      "first_observable_tag": "FIC-11.SP",
+      "first_observable_s": 1966492.1,
+      "detection_lead_s": 80.0,
+      "propagation": [
+        [
+          "FIC-11.SP",
+          0.0
+        ],
+        [
+          "DIT-1",
+          4990.0
+        ],
+        [
+          "CALC-DOSE",
+          7100.0
+        ],
+        [
+          "AIT-13",
+          22500.0
+        ]
+      ],
+      "uncontaminated_window_s": 718578.1,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 25140.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-003",
+      "class": "fault",
+      "severity": "moderate",
+      "true_onset_s": 2684990.2,
+      "true_end_s": 3014243.3,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S5",
+      "symptom_label": "cycling on the feed or lime side",
+      "true_root_cause": "RC-E1",
+      "true_root_cause_name": "vortexing",
+      "true_root_cause_label": "Pit pump vortexing",
+      "mechanism": "With low submergence the pit pumps draw air through a surface vortex. Their head fluctuates and FIC-1 hunts the speed to hold the flow.",
+      "failed_component": "pit pump suction",
+      "candidate_causes": [
+        "RC-E1",
+        "RC-E2",
+        "RC-E3",
+        "RC-E4"
+      ],
+      "injection_layer": 4,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "SI-15",
+          "expected": "erratic",
+          "note": "the pump speed hunts",
+          "rules_in": [
+            "RC-E1"
+          ],
+          "rules_out": [
+            "RC-E2",
+            "RC-E3",
+            "RC-E4"
+          ],
+          "available": true,
+          "observed_change": 2.83203125
+        },
+        {
+          "tag": "JI-15",
+          "expected": "erratic",
+          "note": "power follows the speed",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -4.57763671875
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "the water is steady",
+          "rules_in": [],
+          "rules_out": [
+            "RC-E3"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        },
+        {
+          "tag": "DIT-1",
+          "expected": "flat",
+          "note": "slurry steady",
+          "rules_in": [],
+          "rules_out": [
+            "RC-E2"
+          ],
+          "available": true,
+          "observed_change": 0.09923135080645161
+        },
+        {
+          "tag": "SI-S1",
+          "expected": "flat",
+          "note": "injection pump steady",
+          "rules_in": [],
+          "rules_out": [
+            "RC-E4"
+          ],
+          "available": true,
+          "observed_change": 0.15120967741935484
+        }
+      ],
+      "first_observable_tag": "FIC-1.OP",
+      "first_observable_s": 2685060.2,
+      "detection_lead_s": 70.0,
+      "propagation": [
+        [
+          "SI-15",
+          0.0
+        ],
+        [
+          "DIT-1",
+          19440.0
+        ],
+        [
+          "SI-S1",
+          47410.0
+        ]
+      ],
+      "uncontaminated_window_s": 509566.7,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 4680.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "BEN-001",
+      "class": "benign",
+      "severity": "none",
+      "true_onset_s": 3194557.0,
+      "true_end_s": 3261703.7,
+      "concurrent_with": [],
+      "note": "operator raised the reactor pH setpoint on purpose",
+      "symptom_class": null,
+      "true_root_cause": "BENIGN",
+      "benign_kind": "ph_sp",
+      "candidate_causes": [],
+      "injection_layer": 3,
+      "masked_by_control": false,
+      "discriminating_evidence": [],
+      "first_observable_tag": "AIC-12.SP",
+      "first_observable_s": 3194567.0,
+      "detection_lead_s": 10.0
+    },
+    {
+      "episode_id": "EP-004",
+      "class": "fault",
+      "severity": "moderate",
+      "true_onset_s": 3441051.4,
+      "true_end_s": 3889788.9,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S3",
+      "symptom_label": "pit pumps working harder, feed flow on setpoint",
+      "true_root_cause": "RC-C3",
+      "true_root_cause_name": "line_scale",
+      "true_root_cause_label": "Scale in the 10\"-CTW-003 feed line",
+      "mechanism": "Iron and gypsum scale builds inside the feed line from the pit to the plant, raising its friction. The pumps make more head for the same flow.",
+      "failed_component": "10\"-CTW-003 feed line",
+      "candidate_causes": [
+        "RC-C1",
+        "RC-C2",
+        "RC-C3",
+        "RC-C4"
+      ],
+      "injection_layer": 6,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "PIT-10",
+          "expected": "rises",
+          "note": "more friction downstream of the header",
+          "rules_in": [
+            "RC-C3",
+            "RC-C4"
+          ],
+          "rules_out": [
+            "RC-C1",
+            "RC-C2"
+          ],
+          "available": true,
+          "observed_change": 0.289306640625
+        },
+        {
+          "tag": "LIT-12",
+          "expected": "flat",
+          "note": "the reactor overflows the same flow",
+          "rules_in": [],
+          "rules_out": [
+            "RC-C4"
+          ],
+          "available": true,
+          "observed_change": -0.0008544921875
+        },
+        {
+          "tag": "LIT-PIT",
+          "expected": "flat",
+          "note": "pit level normal",
+          "rules_in": [],
+          "rules_out": [
+            "RC-C1"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        },
+        {
+          "tag": "SI-15",
+          "expected": "rises",
+          "note": "pumps run faster",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": 2.34375
+        }
+      ],
+      "first_observable_tag": "FIC-11.SP",
+      "first_observable_s": 3441521.4,
+      "detection_lead_s": 470.0,
+      "propagation": [
+        [
+          "PIT-10",
+          0.0
+        ],
+        [
+          "SI-15",
+          10030.0
+        ]
+      ],
+      "uncontaminated_window_s": 692960.7,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 57810.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-005",
+      "class": "fault",
+      "severity": "subtle",
+      "true_onset_s": 4134012.1,
+      "true_end_s": 4616476.3,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S1",
+      "symptom_label": "lime slurry demand rising, reactor pH on setpoint",
+      "true_root_cause": "RC-A3",
+      "true_root_cause_name": "probe_drift",
+      "true_root_cause_label": "pH probe AE-12 drifting low",
+      "mechanism": "Lime coating on the glass membrane of the control probe makes it read low. AIC-12 sees a pH below setpoint and adds lime until the false reading is back on target, so the real pH climbs above 10 and lime is wasted.",
+      "failed_component": "AE-12",
+      "candidate_causes": [
+        "RC-A1",
+        "RC-A2",
+        "RC-A3",
+        "RC-A4"
+      ],
+      "injection_layer": 7,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "AIT-13",
+          "expected": "rises",
+          "note": "the second probe reads higher and higher than AE-12",
+          "rules_in": [
+            "RC-A3"
+          ],
+          "rules_out": [
+            "RC-A1",
+            "RC-A2",
+            "RC-A4"
+          ],
+          "available": true,
+          "observed_change": 0.205078125
+        },
+        {
+          "tag": "AIC-12.PV",
+          "expected": "flat",
+          "note": "the control reading sits on setpoint",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -0.00341796875
+        },
+        {
+          "tag": "CALC-DOSE",
+          "expected": "rises",
+          "note": "more CaO per cubic metre, really added",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A2"
+          ],
+          "available": true,
+          "observed_change": 0.043182054327371766
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "the water is unchanged",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A1"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        },
+        {
+          "tag": "DIT-1",
+          "expected": "flat",
+          "note": "slurry strength normal",
+          "rules_in": [],
+          "rules_out": [
+            "RC-A2"
+          ],
+          "available": true,
+          "observed_change": 0.0732421875
+        }
+      ],
+      "first_observable_tag": "FIC-11.SP",
+      "first_observable_s": 4134022.1,
+      "detection_lead_s": 10.0,
+      "propagation": [
+        [
+          "CALC-DOSE",
+          0.0
+        ],
+        [
+          "AIT-13",
+          700.0
+        ],
+        [
+          "AIC-12.PV",
+          475750.0
+        ]
+      ],
+      "uncontaminated_window_s": 655264.2,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 183170.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-006",
+      "class": "fault",
+      "severity": "obvious",
+      "true_onset_s": 4789276.3,
+      "true_end_s": 4844685.1,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S4",
+      "symptom_label": "reactor pH off target",
+      "true_root_cause": "RC-D3",
+      "true_root_cause_name": "stp_failure",
+      "true_root_cause_label": "Slaker transfer pump failure",
+      "mechanism": "The pump that fills Storage 1 from the slaker loses its capacity (worn or blocked impeller). Storage 1 drains over hours with LIC-1 at full output, and once it is empty the injection pump loses suction and lime stops.",
+      "failed_component": "slaker transfer pump",
+      "candidate_causes": [
+        "RC-D1",
+        "RC-D2",
+        "RC-D3",
+        "RC-D4",
+        "RC-D5"
+      ],
+      "injection_layer": 6,
+      "masked_by_control": false,
+      "discriminating_evidence": [
+        {
+          "tag": "LIC-1.PV",
+          "expected": "falls",
+          "note": "Storage 1 drains",
+          "rules_in": [
+            "RC-D3"
+          ],
+          "rules_out": [
+            "RC-D1",
+            "RC-D2",
+            "RC-D4",
+            "RC-D5"
+          ],
+          "available": true,
+          "observed_change": -2.3779296875
+        },
+        {
+          "tag": "SI-STP",
+          "expected": "rises",
+          "note": "the level controller runs the transfer pump flat out",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": 57.03125
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "no change in the water",
+          "rules_in": [],
+          "rules_out": [
+            "RC-D5"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        }
+      ],
+      "first_observable_tag": "LIC-1.OP",
+      "first_observable_s": 4789296.3,
+      "detection_lead_s": 20.0,
+      "propagation": [
+        [
+          "SI-STP",
+          0.0
+        ],
+        [
+          "LIC-1.PV",
+          10.0
+        ]
+      ],
+      "uncontaminated_window_s": 281879.5,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 220.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "BEN-002",
+      "class": "benign",
+      "severity": "none",
+      "true_onset_s": 5071155.8,
+      "true_end_s": 5218130.9,
+      "concurrent_with": [],
+      "note": "operator raised the treatment rate on purpose",
+      "symptom_class": null,
+      "true_root_cause": "BENIGN",
+      "benign_kind": "rate_change",
+      "candidate_causes": [],
+      "injection_layer": 3,
+      "masked_by_control": false,
+      "discriminating_evidence": [],
+      "first_observable_tag": "FIC-1.SP",
+      "first_observable_s": 5071165.8,
+      "detection_lead_s": 10.0
+    },
+    {
+      "episode_id": "EP-007",
+      "class": "fault",
+      "severity": "moderate",
+      "true_onset_s": 5455447.8,
+      "true_end_s": 5689727.3,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S5",
+      "symptom_label": "cycling on the feed or lime side",
+      "true_root_cause": "RC-E2",
+      "true_root_cause_name": "agitator_degraded",
+      "true_root_cause_label": "Storage 1 agitator AG-1 degraded",
+      "mechanism": "AG-1 loses pumping (worn or broken blade). Solids settle in Storage 1 and the slurry drawn from the outlet varies in strength, so the lime delivered per cubic metre of slurry swings and the reactor pH cycles.",
+      "failed_component": "Storage 1 agitator AG-1",
+      "candidate_causes": [
+        "RC-E1",
+        "RC-E2",
+        "RC-E3",
+        "RC-E4"
+      ],
+      "injection_layer": 6,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "JI-A1",
+          "expected": "falls",
+          "note": "the agitator draws less power",
+          "rules_in": [
+            "RC-E2"
+          ],
+          "rules_out": [
+            "RC-E1",
+            "RC-E3",
+            "RC-E4"
+          ],
+          "available": true,
+          "observed_change": -1.951904296875
+        },
+        {
+          "tag": "DIT-1",
+          "expected": "erratic",
+          "note": "slurry strength at the outlet swings",
+          "rules_in": [
+            "RC-E2"
+          ],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -21.7529296875
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "the water is steady",
+          "rules_in": [],
+          "rules_out": [
+            "RC-E3"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        },
+        {
+          "tag": "SI-15",
+          "expected": "flat",
+          "note": "pit pumps steady",
+          "rules_in": [],
+          "rules_out": [
+            "RC-E1"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        }
+      ],
+      "first_observable_tag": "JI-A1",
+      "first_observable_s": 5455467.8,
+      "detection_lead_s": 20.0,
+      "propagation": [
+        [
+          "JI-A1",
+          0.0
+        ],
+        [
+          "DIT-1",
+          10.0
+        ]
+      ],
+      "uncontaminated_window_s": 716776.0,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 1190.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-008",
+      "class": "fault",
+      "severity": "subtle",
+      "true_onset_s": 6172223.8,
+      "true_end_s": 6706370.6,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S3",
+      "symptom_label": "pit pumps working harder, feed flow on setpoint",
+      "true_root_cause": "RC-C4",
+      "true_root_cause_name": "feed_meter_low",
+      "true_root_cause_label": "Feed magmeter FIT-1 reading low",
+      "mechanism": "FIT-1 reads low (electrode coating). FIC-1 holds the false reading on setpoint, so the real feed flow rises, and with it the friction, the reactor level over the weir and the lime demand.",
+      "failed_component": "FIT-1",
+      "candidate_causes": [
+        "RC-C1",
+        "RC-C2",
+        "RC-C3",
+        "RC-C4"
+      ],
+      "injection_layer": 7,
+      "masked_by_control": true,
+      "discriminating_evidence": [
+        {
+          "tag": "LIT-12",
+          "expected": "rises",
+          "note": "more water really crossing the weir",
+          "rules_in": [
+            "RC-C4"
+          ],
+          "rules_out": [
+            "RC-C1",
+            "RC-C2",
+            "RC-C3"
+          ],
+          "available": true,
+          "observed_change": 0.0093994140625
+        },
+        {
+          "tag": "PIT-10",
+          "expected": "rises",
+          "note": "more flow, more friction",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": 0.087890625
+        },
+        {
+          "tag": "FIC-11.SP",
+          "expected": "rises",
+          "note": "more water needs more lime",
+          "rules_in": [
+            "RC-C4"
+          ],
+          "rules_out": [
+            "RC-C3"
+          ],
+          "available": true,
+          "observed_change": 0.33233198467918657
+        },
+        {
+          "tag": "LIT-PIT",
+          "expected": "flat",
+          "note": "pit level normal",
+          "rules_in": [],
+          "rules_out": [
+            "RC-C1"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        }
+      ],
+      "first_observable_tag": "FIC-11.SP",
+      "first_observable_s": 6172383.8,
+      "detection_lead_s": 160.0,
+      "propagation": [
+        [
+          "FIC-11.SP",
+          0.0
+        ],
+        [
+          "PIT-10",
+          3460.0
+        ],
+        [
+          "LIT-12",
+          41110.0
+        ]
+      ],
+      "uncontaminated_window_s": 770647.2,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 43850.0,
+        "withheld_evidence": []
+      }
+    },
+    {
+      "episode_id": "EP-009",
+      "class": "fault",
+      "severity": "obvious",
+      "true_onset_s": 6942871.0,
+      "true_end_s": 7014871.0,
+      "concurrent_with": [],
+      "note": "",
+      "symptom_class": "S4",
+      "symptom_label": "reactor pH off target",
+      "true_root_cause": "RC-D1",
+      "true_root_cause_name": "ph_manual",
+      "true_root_cause_label": "AIC-12 left in manual",
+      "mechanism": "Nothing is wrong with the plant. The pH controller was put in manual and left there, so the slurry flow setpoint is frozen and the reactor pH wanders with the water.",
+      "failed_component": "AIC-12",
+      "candidate_causes": [
+        "RC-D1",
+        "RC-D2",
+        "RC-D3",
+        "RC-D4",
+        "RC-D5"
+      ],
+      "injection_layer": 3,
+      "masked_by_control": false,
+      "discriminating_evidence": [
+        {
+          "tag": "AIC-12.MODE",
+          "expected": "steps",
+          "note": "the mode tag says MAN",
+          "rules_in": [
+            "RC-D1"
+          ],
+          "rules_out": [
+            "RC-D2",
+            "RC-D3",
+            "RC-D4",
+            "RC-D5"
+          ],
+          "available": true,
+          "observed_change": -1.0
+        },
+        {
+          "tag": "FIC-11.SP",
+          "expected": "frozen",
+          "note": "the slurry flow setpoint stops moving while the pH drifts; the slurry flow loop itself keeps working",
+          "rules_in": [
+            "RC-D1"
+          ],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -0.16978576391470968
+        },
+        {
+          "tag": "AIC-12.PV",
+          "expected": "erratic",
+          "note": "pH wanders with the feed acidity",
+          "rules_in": [],
+          "rules_out": [],
+          "available": true,
+          "observed_change": -0.1640625
+        },
+        {
+          "tag": "AIT-10",
+          "expected": "flat",
+          "note": "no change in the water",
+          "rules_in": [],
+          "rules_out": [
+            "RC-D5"
+          ],
+          "available": true,
+          "observed_change": 0.0
+        }
+      ],
+      "first_observable_tag": "AIC-12.MODE",
+      "first_observable_s": 6942881.0,
+      "detection_lead_s": 10.0,
+      "propagation": [
+        [
+          "AIC-12.MODE",
+          0.0
+        ],
+        [
+          "FIC-11.SP",
+          680.0
+        ],
+        [
+          "AIC-12.PV",
+          1340.0
+        ]
+      ],
+      "uncontaminated_window_s": null,
+      "effects_measurable": true,
+      "difficulty": {
+        "sigma_detector_lead_s": 34690.0,
+        "withheld_evidence": []
+      }
+    }
+  ],
+  "tag_count": 94,
+  "ballast_tag_count": 60
+}

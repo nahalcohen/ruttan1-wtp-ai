@@ -35,7 +35,7 @@ def plant_tags() -> list[TagSpec]:
         *_loop("AIC-12", "Reactor 1 pH, AE-12", "pH", 0, 14, "ph",
                "AT-12", "NODE-RX", "pH controller output (lime slurry flow demand)",
                "Reactor 1 pH setpoint"),
-        *_loop("FIC-11", "Lime slurry flow to Reactor 1, FIT-11", "m3/h", 0, 12, "flow",
+        *_loop("FIC-11", "Lime slurry flow to Reactor 1, FIT-11", "m3/h", -1, 12, "flow",
                "FT-11", "NODE-LS", "Injection Pump 1 VFD SC-S1 speed demand",
                "Lime slurry flow setpoint"),
         *_loop("LIC-1", "Storage 1 level, LT-1", "m", 0, 5, "level",

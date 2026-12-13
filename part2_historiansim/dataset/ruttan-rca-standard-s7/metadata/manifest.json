@@ -1,0 +1,249 @@
+{
+  "scenario": "ruttan-rca",
+  "unit": "ruttan_lime_reactor",
+  "seed": 7,
+  "config_hash": "e3bc68e6709619d7",
+  "config": {
+    "name": "ruttan-rca",
+    "unit": "ruttan_lime_reactor",
+    "recipe": "rca-benchmark",
+    "description": "RX-1 Ruttan Mine WTP lime neutralisation reactor, 90 day historian extract.",
+    "seed": 7,
+    "time": {
+      "start": "2024-03-01T00:00:00",
+      "timezone": "America/Chicago",
+      "days": 90.0,
+      "dt_scan": 10.0,
+      "dt_sim": 5.0
+    },
+    "params": {},
+    "loops": [
+      {
+        "name": "FIC-1",
+        "pv_source": "FT-1",
+        "mv_tag": "SC-15",
+        "kc": 0.00012,
+        "ti": 12.0,
+        "td": 0.0,
+        "sp": 625.0,
+        "action": "reverse",
+        "mode": "AUTO",
+        "man_output": 0.5,
+        "out_min": 0.0,
+        "out_max": 1.0,
+        "out_rate_limit": null,
+        "scan_s": null,
+        "sp_limits": null,
+        "cascade_to": null,
+        "ratio_to": null,
+        "ratio": null
+      },
+      {
+        "name": "AIC-12",
+        "pv_source": "AT-12",
+        "mv_tag": "AIC-12.OUT",
+        "kc": 0.04,
+        "ti": 300.0,
+        "td": 0.0,
+        "sp": 10.0,
+        "action": "reverse",
+        "mode": "AUTO",
+        "man_output": 0.5,
+        "out_min": 0.0,
+        "out_max": 1.0,
+        "out_rate_limit": null,
+        "scan_s": null,
+        "sp_limits": null,
+        "cascade_to": "FIC-11",
+        "ratio_to": null,
+        "ratio": null
+      },
+      {
+        "name": "FIC-11",
+        "pv_source": "FT-11",
+        "mv_tag": "SC-S1",
+        "kc": 0.03,
+        "ti": 15.0,
+        "td": 0.0,
+        "sp": 4.297449917206239,
+        "action": "reverse",
+        "mode": "CAS",
+        "man_output": 0.5,
+        "out_min": 0.0,
+        "out_max": 1.0,
+        "out_rate_limit": null,
+        "scan_s": null,
+        "sp_limits": [
+          0.0,
+          11.0
+        ],
+        "cascade_to": null,
+        "ratio_to": null,
+        "ratio": null
+      },
+      {
+        "name": "LIC-1",
+        "pv_source": "LT-1",
+        "mv_tag": "SC-STP",
+        "kc": 2.0,
+        "ti": 7200.0,
+        "td": 0.0,
+        "sp": 2.5,
+        "action": "reverse",
+        "mode": "AUTO",
+        "man_output": 0.5,
+        "out_min": 0.0,
+        "out_max": 1.0,
+        "out_rate_limit": null,
+        "scan_s": null,
+        "sp_limits": null,
+        "cascade_to": null,
+        "ratio_to": null,
+        "ratio": null
+      }
+    ],
+    "disturbances": {
+      "ambient": {
+        "annual_mean": 14.0,
+        "annual_amplitude": 12.0,
+        "diurnal_amplitude": 6.0,
+        "diurnal_variability": 0.45,
+        "front_sigma": 3.2,
+        "front_tau_h": 40.0,
+        "peak_hour": 15.0
+      },
+      "channels": {
+        "T_feed": {
+          "mean": 14.0,
+          "units": "degC",
+          "description": "AMD temperature at the pit pump intakes",
+          "sigma": 0.3,
+          "tau_s": 28800.0,
+          "ambient_coupling": 0.25,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 1.0,
+          "rng_stream": null
+        },
+        "s_feed": {
+          "mean": 1.0,
+          "units": "-",
+          "description": "Feed acidity strength, fraction of design",
+          "sigma": 0.015,
+          "tau_s": 36000.0,
+          "ambient_coupling": 0.0,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 1.0,
+          "rng_stream": null
+        },
+        "w_slaker": {
+          "mean": 15.0,
+          "units": "wt%",
+          "description": "Slaker product solids",
+          "sigma": 0.2,
+          "tau_s": 14400.0,
+          "ambient_coupling": 0.0,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 100.0,
+          "rng_stream": null
+        },
+        "lime_react": {
+          "mean": 1.0,
+          "units": "-",
+          "description": "Quicklime reactivity, truck to truck",
+          "sigma": 0.01,
+          "tau_s": 86400.0,
+          "ambient_coupling": 0.0,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 1.0,
+          "rng_stream": null
+        },
+        "z_pit": {
+          "mean": 265.0,
+          "units": "m",
+          "description": "Open pit water surface elevation",
+          "sigma": 0.12,
+          "tau_s": 432000.0,
+          "ambient_coupling": 0.0,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 1.0,
+          "rng_stream": null
+        },
+        "pit_suction": {
+          "mean": 1.0,
+          "units": "-",
+          "description": "Pit pump suction condition, head fraction",
+          "sigma": 0.002,
+          "tau_s": 1800.0,
+          "ambient_coupling": 0.0,
+          "diurnal_amplitude": 0.0,
+          "diurnal_peak_hour": 15.0,
+          "floor": null,
+          "si_divisor": 1.0,
+          "rng_stream": null
+        }
+      }
+    },
+    "episodes": {
+      "baseline_days": 14.0,
+      "n_faults": 9,
+      "min_gap_days": 2.0,
+      "n_benign": 2,
+      "n_concurrent": 0,
+      "background_fouling": false,
+      "difficulty": "standard",
+      "severity_weights": {
+        "subtle": 0.4,
+        "moderate": 0.4,
+        "obvious": 0.2
+      },
+      "symptom_weights": {
+        "S1": 0.2,
+        "S2": 0.2,
+        "S3": 0.2,
+        "S4": 0.2,
+        "S5": 0.2
+      },
+      "cause_ids": [
+        "RC-B1",
+        "RC-A2",
+        "RC-E1",
+        "RC-C3",
+        "RC-A3",
+        "RC-D3",
+        "RC-E2",
+        "RC-C4",
+        "RC-D1"
+      ],
+      "severities": [
+        "moderate",
+        "moderate",
+        "moderate",
+        "moderate",
+        "subtle",
+        "obvious",
+        "moderate",
+        "subtle",
+        "obvious"
+      ],
+      "benign_kinds": [
+        "ph_sp",
+        "rate_change"
+      ]
+    },
+    "ballast_tags": 60
+  },
+  "rows_long_format": 5106961,
+  "tag_count": 94,
+  "ballast_tag_count": 60,
+  "compression_ratio": 0.0699
+}
